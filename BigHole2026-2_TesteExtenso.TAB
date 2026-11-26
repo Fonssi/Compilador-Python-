@@ -1,0 +1,327 @@
+RELATÓRIO DA TABELA DE SÍMBOLOS
+Texto fonte analisado: C:\Users\danie\Compilador-Python-\BigHole2026-2_TesteExtenso.262
+
+Entrada: 1, Codigo: C01, Lexeme: ProjetoTeste2026,
+QtdCharAntesTrunc: 16, QtdCharDepoisTrunc: 16, TipoSimb: Tipo.VOID, Linhas: [12].
+------------------------------------------------------------
+Entrada: 2, Codigo: C01, Lexeme: varType,
+QtdCharAntesTrunc: 7, QtdCharDepoisTrunc: 7, TipoSimb: Tipo.VOID, Linhas: [17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43, 45, 53, 60, 75, 76, 77, 78, 79, 121, 129, 142, 143, 152, 153].
+------------------------------------------------------------
+Entrada: 3, Codigo: C01, Lexeme: contador,
+QtdCharAntesTrunc: 8, QtdCharDepoisTrunc: 8, TipoSimb: Tipo.VOID, Linhas: [17].
+------------------------------------------------------------
+Entrada: 4, Codigo: C01, Lexeme: indice,
+QtdCharAntesTrunc: 6, QtdCharDepoisTrunc: 6, TipoSimb: Tipo.VOID, Linhas: [17].
+------------------------------------------------------------
+Entrada: 5, Codigo: C01, Lexeme: total,
+QtdCharAntesTrunc: 5, QtdCharDepoisTrunc: 5, TipoSimb: Tipo.VOID, Linhas: [17].
+------------------------------------------------------------
+Entrada: 6, Codigo: C01, Lexeme: valor2,
+QtdCharAntesTrunc: 6, QtdCharDepoisTrunc: 6, TipoSimb: Tipo.VOID, Linhas: [17].
+------------------------------------------------------------
+Entrada: 7, Codigo: C01, Lexeme: altura,
+QtdCharAntesTrunc: 6, QtdCharDepoisTrunc: 6, TipoSimb: Tipo.VOID, Linhas: [19].
+------------------------------------------------------------
+Entrada: 8, Codigo: C01, Lexeme: peso,
+QtdCharAntesTrunc: 4, QtdCharDepoisTrunc: 4, TipoSimb: Tipo.VOID, Linhas: [19].
+------------------------------------------------------------
+Entrada: 9, Codigo: C01, Lexeme: media,
+QtdCharAntesTrunc: 5, QtdCharDepoisTrunc: 5, TipoSimb: Tipo.VOID, Linhas: [19].
+------------------------------------------------------------
+Entrada: 10, Codigo: C01, Lexeme: taxa,
+QtdCharAntesTrunc: 4, QtdCharDepoisTrunc: 4, TipoSimb: Tipo.VOID, Linhas: [19].
+------------------------------------------------------------
+Entrada: 11, Codigo: C01, Lexeme: nome,
+QtdCharAntesTrunc: 4, QtdCharDepoisTrunc: 4, TipoSimb: Tipo.VOID, Linhas: [21].
+------------------------------------------------------------
+Entrada: 12, Codigo: C01, Lexeme: mensagem,
+QtdCharAntesTrunc: 8, QtdCharDepoisTrunc: 8, TipoSimb: Tipo.VOID, Linhas: [21].
+------------------------------------------------------------
+Entrada: 13, Codigo: C01, Lexeme: descricao,
+QtdCharAntesTrunc: 9, QtdCharDepoisTrunc: 9, TipoSimb: Tipo.VOID, Linhas: [21].
+------------------------------------------------------------
+Entrada: 14, Codigo: C01, Lexeme: ativo,
+QtdCharAntesTrunc: 5, QtdCharDepoisTrunc: 5, TipoSimb: Tipo.VOID, Linhas: [23].
+------------------------------------------------------------
+Entrada: 15, Codigo: C01, Lexeme: terminou,
+QtdCharAntesTrunc: 8, QtdCharDepoisTrunc: 8, TipoSimb: Tipo.VOID, Linhas: [23].
+------------------------------------------------------------
+Entrada: 16, Codigo: C01, Lexeme: valido,
+QtdCharAntesTrunc: 6, QtdCharDepoisTrunc: 6, TipoSimb: Tipo.VOID, Linhas: [23].
+------------------------------------------------------------
+Entrada: 17, Codigo: C01, Lexeme: inicial,
+QtdCharAntesTrunc: 7, QtdCharDepoisTrunc: 7, TipoSimb: Tipo.VOID, Linhas: [25].
+------------------------------------------------------------
+Entrada: 18, Codigo: C01, Lexeme: codigo,
+QtdCharAntesTrunc: 6, QtdCharDepoisTrunc: 6, TipoSimb: Tipo.VOID, Linhas: [25].
+------------------------------------------------------------
+Entrada: 19, Codigo: C01, Lexeme: semRetorno,
+QtdCharAntesTrunc: 10, QtdCharDepoisTrunc: 10, TipoSimb: Tipo.VOID, Linhas: [27].
+------------------------------------------------------------
+Entrada: 20, Codigo: C01, Lexeme: numeros,
+QtdCharAntesTrunc: 7, QtdCharDepoisTrunc: 7, TipoSimb: Tipo.VOID, Linhas: [29, 122, 123, 124].
+------------------------------------------------------------
+Entrada: 21, Codigo: C06, Lexeme: 10,
+QtdCharAntesTrunc: 2, QtdCharDepoisTrunc: 2, TipoSimb: Tipo.INT, Linhas: [29].
+------------------------------------------------------------
+Entrada: 22, Codigo: C01, Lexeme: amostras,
+QtdCharAntesTrunc: 8, QtdCharDepoisTrunc: 8, TipoSimb: Tipo.VOID, Linhas: [29, 124, 125].
+------------------------------------------------------------
+Entrada: 23, Codigo: C06, Lexeme: 25,
+QtdCharAntesTrunc: 2, QtdCharDepoisTrunc: 2, TipoSimb: Tipo.INT, Linhas: [29].
+------------------------------------------------------------
+Entrada: 24, Codigo: C01, Lexeme: buffer,
+QtdCharAntesTrunc: 6, QtdCharDepoisTrunc: 6, TipoSimb: Tipo.VOID, Linhas: [29].
+------------------------------------------------------------
+Entrada: 25, Codigo: C06, Lexeme: 100,
+QtdCharAntesTrunc: 3, QtdCharDepoisTrunc: 3, TipoSimb: Tipo.INT, Linhas: [29].
+------------------------------------------------------------
+Entrada: 26, Codigo: C01, Lexeme: medidas,
+QtdCharAntesTrunc: 7, QtdCharDepoisTrunc: 7, TipoSimb: Tipo.VOID, Linhas: [31].
+------------------------------------------------------------
+Entrada: 27, Codigo: C06, Lexeme: 5,
+QtdCharAntesTrunc: 1, QtdCharDepoisTrunc: 1, TipoSimb: Tipo.INT, Linhas: [31].
+------------------------------------------------------------
+Entrada: 28, Codigo: C01, Lexeme: resultados,
+QtdCharAntesTrunc: 10, QtdCharDepoisTrunc: 10, TipoSimb: Tipo.VOID, Linhas: [31].
+------------------------------------------------------------
+Entrada: 29, Codigo: C06, Lexeme: 12,
+QtdCharAntesTrunc: 2, QtdCharDepoisTrunc: 2, TipoSimb: Tipo.INT, Linhas: [31].
+------------------------------------------------------------
+Entrada: 30, Codigo: C01, Lexeme: textos,
+QtdCharAntesTrunc: 6, QtdCharDepoisTrunc: 6, TipoSimb: Tipo.VOID, Linhas: [33].
+------------------------------------------------------------
+Entrada: 31, Codigo: C06, Lexeme: 8,
+QtdCharAntesTrunc: 1, QtdCharDepoisTrunc: 1, TipoSimb: Tipo.INT, Linhas: [33].
+------------------------------------------------------------
+Entrada: 32, Codigo: C01, Lexeme: estados,
+QtdCharAntesTrunc: 7, QtdCharDepoisTrunc: 7, TipoSimb: Tipo.VOID, Linhas: [35].
+------------------------------------------------------------
+Entrada: 33, Codigo: C06, Lexeme: 4,
+QtdCharAntesTrunc: 1, QtdCharDepoisTrunc: 1, TipoSimb: Tipo.INT, Linhas: [35].
+------------------------------------------------------------
+Entrada: 34, Codigo: C01, Lexeme: letras,
+QtdCharAntesTrunc: 6, QtdCharDepoisTrunc: 6, TipoSimb: Tipo.VOID, Linhas: [37].
+------------------------------------------------------------
+Entrada: 35, Codigo: C06, Lexeme: 26,
+QtdCharAntesTrunc: 2, QtdCharDepoisTrunc: 2, TipoSimb: Tipo.INT, Linhas: [37].
+------------------------------------------------------------
+Entrada: 36, Codigo: C01, Lexeme: IdentificadorComNomeExatamente,
+QtdCharAntesTrunc: 57, QtdCharDepoisTrunc: 30, TipoSimb: Tipo.VOID, Linhas: [39].
+------------------------------------------------------------
+Entrada: 37, Codigo: C01, Lexeme: identificador_com_sublinhado_1,
+QtdCharAntesTrunc: 32, QtdCharDepoisTrunc: 30, TipoSimb: Tipo.VOID, Linhas: [41].
+------------------------------------------------------------
+Entrada: 38, Codigo: C01, Lexeme: NomeComCaixaMista,
+QtdCharAntesTrunc: 17, QtdCharDepoisTrunc: 17, TipoSimb: Tipo.VOID, Linhas: [43].
+------------------------------------------------------------
+Entrada: 39, Codigo: C01, Lexeme: nomecomcaixamista,
+QtdCharAntesTrunc: 17, QtdCharDepoisTrunc: 17, TipoSimb: Tipo.VOID, Linhas: [43].
+------------------------------------------------------------
+Entrada: 40, Codigo: C01, Lexeme: constanteGrande,
+QtdCharAntesTrunc: 15, QtdCharDepoisTrunc: 15, TipoSimb: Tipo.VOID, Linhas: [45].
+------------------------------------------------------------
+Entrada: 41, Codigo: C01, Lexeme: =,
+QtdCharAntesTrunc: 1, QtdCharDepoisTrunc: 1, TipoSimb: Tipo.VOID, Linhas: [45].
+------------------------------------------------------------
+Entrada: 42, Codigo: C06, Lexeme: 123456789012345678901234567890,
+QtdCharAntesTrunc: 40, QtdCharDepoisTrunc: 30, TipoSimb: Tipo.INT, Linhas: [45].
+------------------------------------------------------------
+Entrada: 43, Codigo: C01, Lexeme: endDeclarations,
+QtdCharAntesTrunc: 15, QtdCharDepoisTrunc: 15, TipoSimb: Tipo.VOID, Linhas: [47].
+------------------------------------------------------------
+Entrada: 44, Codigo: C01, Lexeme: funcType,
+QtdCharAntesTrunc: 8, QtdCharDepoisTrunc: 8, TipoSimb: Tipo.VOID, Linhas: [52, 59, 66, 74, 120, 128, 141, 151].
+------------------------------------------------------------
+Entrada: 45, Codigo: C01, Lexeme: soma,
+QtdCharAntesTrunc: 4, QtdCharDepoisTrunc: 4, TipoSimb: Tipo.VOID, Linhas: [52].
+------------------------------------------------------------
+Entrada: 46, Codigo: C01, Lexeme: paramType,
+QtdCharAntesTrunc: 9, QtdCharDepoisTrunc: 9, TipoSimb: Tipo.VOID, Linhas: [52, 59, 66, 74, 120, 128, 141].
+------------------------------------------------------------
+Entrada: 47, Codigo: C01, Lexeme: a,
+QtdCharAntesTrunc: 1, QtdCharDepoisTrunc: 1, TipoSimb: Tipo.VOID, Linhas: [52, 54, 129, 130, 132].
+------------------------------------------------------------
+Entrada: 48, Codigo: C01, Lexeme: b,
+QtdCharAntesTrunc: 1, QtdCharDepoisTrunc: 1, TipoSimb: Tipo.VOID, Linhas: [52, 54, 129, 131, 132].
+------------------------------------------------------------
+Entrada: 49, Codigo: C01, Lexeme: c,
+QtdCharAntesTrunc: 1, QtdCharDepoisTrunc: 1, TipoSimb: Tipo.VOID, Linhas: [52, 54, 129, 132, 133, 134, 135, 136, 137, 138].
+------------------------------------------------------------
+Entrada: 50, Codigo: C01, Lexeme: resultado,
+QtdCharAntesTrunc: 9, QtdCharDepoisTrunc: 9, TipoSimb: Tipo.VOID, Linhas: [53, 54, 55, 56].
+------------------------------------------------------------
+Entrada: 51, Codigo: C01, Lexeme: endFunction,
+QtdCharAntesTrunc: 11, QtdCharDepoisTrunc: 11, TipoSimb: Tipo.VOID, Linhas: [57, 64, 72, 118, 126, 139, 149, 164].
+------------------------------------------------------------
+Entrada: 52, Codigo: C01, Lexeme: calculaMedia,
+QtdCharAntesTrunc: 12, QtdCharDepoisTrunc: 12, TipoSimb: Tipo.VOID, Linhas: [59].
+------------------------------------------------------------
+Entrada: 53, Codigo: C01, Lexeme: n1,
+QtdCharAntesTrunc: 2, QtdCharDepoisTrunc: 2, TipoSimb: Tipo.VOID, Linhas: [59, 61].
+------------------------------------------------------------
+Entrada: 54, Codigo: C01, Lexeme: n2,
+QtdCharAntesTrunc: 2, QtdCharDepoisTrunc: 2, TipoSimb: Tipo.VOID, Linhas: [59, 61].
+------------------------------------------------------------
+Entrada: 55, Codigo: C01, Lexeme: n3,
+QtdCharAntesTrunc: 2, QtdCharDepoisTrunc: 2, TipoSimb: Tipo.VOID, Linhas: [59, 61].
+------------------------------------------------------------
+Entrada: 56, Codigo: C01, Lexeme: resultadoMedia,
+QtdCharAntesTrunc: 14, QtdCharDepoisTrunc: 14, TipoSimb: Tipo.VOID, Linhas: [60, 61, 62, 63].
+------------------------------------------------------------
+Entrada: 57, Codigo: C07, Lexeme: 3.0,
+QtdCharAntesTrunc: 3, QtdCharDepoisTrunc: 3, TipoSimb: Tipo.PFO, Linhas: [61].
+------------------------------------------------------------
+Entrada: 58, Codigo: C01, Lexeme: verificaLimite,
+QtdCharAntesTrunc: 14, QtdCharDepoisTrunc: 14, TipoSimb: Tipo.VOID, Linhas: [66].
+------------------------------------------------------------
+Entrada: 59, Codigo: C01, Lexeme: valor,
+QtdCharAntesTrunc: 5, QtdCharDepoisTrunc: 5, TipoSimb: Tipo.VOID, Linhas: [66, 67].
+------------------------------------------------------------
+Entrada: 60, Codigo: C06, Lexeme: 0,
+QtdCharAntesTrunc: 1, QtdCharDepoisTrunc: 1, TipoSimb: Tipo.INT, Linhas: [67, 81, 82, 107, 110, 122, 123].
+------------------------------------------------------------
+Entrada: 61, Codigo: C01, Lexeme: endIf,
+QtdCharAntesTrunc: 5, QtdCharDepoisTrunc: 5, TipoSimb: Tipo.VOID, Linhas: [71, 105, 111, 115].
+------------------------------------------------------------
+Entrada: 62, Codigo: C01, Lexeme: demonstraComandos,
+QtdCharAntesTrunc: 17, QtdCharDepoisTrunc: 17, TipoSimb: Tipo.VOID, Linhas: [74].
+------------------------------------------------------------
+Entrada: 63, Codigo: C01, Lexeme: limite,
+QtdCharAntesTrunc: 6, QtdCharDepoisTrunc: 6, TipoSimb: Tipo.VOID, Linhas: [74, 88].
+------------------------------------------------------------
+Entrada: 64, Codigo: C01, Lexeme: rotulo,
+QtdCharAntesTrunc: 6, QtdCharDepoisTrunc: 6, TipoSimb: Tipo.VOID, Linhas: [74, 97].
+------------------------------------------------------------
+Entrada: 65, Codigo: C01, Lexeme: i,
+QtdCharAntesTrunc: 1, QtdCharDepoisTrunc: 1, TipoSimb: Tipo.VOID, Linhas: [75, 81, 88, 90, 91].
+------------------------------------------------------------
+Entrada: 66, Codigo: C01, Lexeme: acumulador,
+QtdCharAntesTrunc: 10, QtdCharDepoisTrunc: 10, TipoSimb: Tipo.VOID, Linhas: [75, 82, 90, 92, 107, 108].
+------------------------------------------------------------
+Entrada: 67, Codigo: C01, Lexeme: r,
+QtdCharAntesTrunc: 1, QtdCharDepoisTrunc: 1, TipoSimb: Tipo.VOID, Linhas: [76, 83, 113, 114].
+------------------------------------------------------------
+Entrada: 68, Codigo: C01, Lexeme: textoLocal,
+QtdCharAntesTrunc: 10, QtdCharDepoisTrunc: 10, TipoSimb: Tipo.VOID, Linhas: [77, 84, 98].
+------------------------------------------------------------
+Entrada: 69, Codigo: C01, Lexeme: letraLocal,
+QtdCharAntesTrunc: 10, QtdCharDepoisTrunc: 10, TipoSimb: Tipo.VOID, Linhas: [78, 85, 99].
+------------------------------------------------------------
+Entrada: 70, Codigo: C01, Lexeme: condicao,
+QtdCharAntesTrunc: 8, QtdCharDepoisTrunc: 8, TipoSimb: Tipo.VOID, Linhas: [79, 86, 95].
+------------------------------------------------------------
+Entrada: 71, Codigo: C07, Lexeme: 10.25,
+QtdCharAntesTrunc: 5, QtdCharDepoisTrunc: 5, TipoSimb: Tipo.PFO, Linhas: [83].
+------------------------------------------------------------
+Entrada: 72, Codigo: C04, Lexeme: "TESTE DE CADEIA COM ESPACOS ",
+QtdCharAntesTrunc: 33, QtdCharDepoisTrunc: 30, TipoSimb: Tipo.STRING, Linhas: [84].
+------------------------------------------------------------
+Entrada: 73, Codigo: C05, Lexeme: 'Z',
+QtdCharAntesTrunc: 3, QtdCharDepoisTrunc: 3, TipoSimb: Tipo.CHC, Linhas: [85].
+------------------------------------------------------------
+Entrada: 74, Codigo: C06, Lexeme: 1,
+QtdCharAntesTrunc: 1, QtdCharDepoisTrunc: 1, TipoSimb: Tipo.INT, Linhas: [91, 121, 123, 124, 144].
+------------------------------------------------------------
+Entrada: 75, Codigo: C01, Lexeme: endWhile,
+QtdCharAntesTrunc: 8, QtdCharDepoisTrunc: 8, TipoSimb: Tipo.VOID, Linhas: [93].
+------------------------------------------------------------
+Entrada: 76, Codigo: C04, Lexeme: "CONDICAO FALSA",
+QtdCharAntesTrunc: 16, QtdCharDepoisTrunc: 16, TipoSimb: Tipo.STRING, Linhas: [103].
+------------------------------------------------------------
+Entrada: 77, Codigo: C07, Lexeme: 0.0,
+QtdCharAntesTrunc: 3, QtdCharDepoisTrunc: 3, TipoSimb: Tipo.PFO, Linhas: [113].
+------------------------------------------------------------
+Entrada: 78, Codigo: C01, Lexeme: testaArrays,
+QtdCharAntesTrunc: 11, QtdCharDepoisTrunc: 11, TipoSimb: Tipo.VOID, Linhas: [120].
+------------------------------------------------------------
+Entrada: 79, Codigo: C01, Lexeme: pos,
+QtdCharAntesTrunc: 3, QtdCharDepoisTrunc: 3, TipoSimb: Tipo.VOID, Linhas: [120, 122].
+------------------------------------------------------------
+Entrada: 80, Codigo: C01, Lexeme: local,
+QtdCharAntesTrunc: 5, QtdCharDepoisTrunc: 5, TipoSimb: Tipo.VOID, Linhas: [121, 122, 123].
+------------------------------------------------------------
+Entrada: 81, Codigo: C06, Lexeme: 2,
+QtdCharAntesTrunc: 1, QtdCharDepoisTrunc: 1, TipoSimb: Tipo.INT, Linhas: [123, 124, 125, 145].
+------------------------------------------------------------
+Entrada: 82, Codigo: C06, Lexeme: 3,
+QtdCharAntesTrunc: 1, QtdCharDepoisTrunc: 1, TipoSimb: Tipo.INT, Linhas: [124].
+------------------------------------------------------------
+Entrada: 83, Codigo: C01, Lexeme: testaExpressoes,
+QtdCharAntesTrunc: 15, QtdCharDepoisTrunc: 15, TipoSimb: Tipo.VOID, Linhas: [128].
+------------------------------------------------------------
+Entrada: 84, Codigo: C01, Lexeme: x,
+QtdCharAntesTrunc: 1, QtdCharDepoisTrunc: 1, TipoSimb: Tipo.VOID, Linhas: [128, 130].
+------------------------------------------------------------
+Entrada: 85, Codigo: C01, Lexeme: y,
+QtdCharAntesTrunc: 1, QtdCharDepoisTrunc: 1, TipoSimb: Tipo.VOID, Linhas: [128, 131].
+------------------------------------------------------------
+Entrada: 86, Codigo: C07, Lexeme: 2.0,
+QtdCharAntesTrunc: 3, QtdCharDepoisTrunc: 3, TipoSimb: Tipo.PFO, Linhas: [132].
+------------------------------------------------------------
+Entrada: 87, Codigo: C07, Lexeme: 1.25e10,
+QtdCharAntesTrunc: 7, QtdCharDepoisTrunc: 7, TipoSimb: Tipo.PFO, Linhas: [133].
+------------------------------------------------------------
+Entrada: 88, Codigo: C07, Lexeme: 9.5e-3,
+QtdCharAntesTrunc: 6, QtdCharDepoisTrunc: 6, TipoSimb: Tipo.PFO, Linhas: [134].
+------------------------------------------------------------
+Entrada: 89, Codigo: C07, Lexeme: 7.0e+2,
+QtdCharAntesTrunc: 6, QtdCharDepoisTrunc: 6, TipoSimb: Tipo.PFO, Linhas: [135].
+------------------------------------------------------------
+Entrada: 90, Codigo: C07, Lexeme: 2.5,
+QtdCharAntesTrunc: 3, QtdCharDepoisTrunc: 3, TipoSimb: Tipo.PFO, Linhas: [136].
+------------------------------------------------------------
+Entrada: 91, Codigo: C01, Lexeme: testaIdentificadores,
+QtdCharAntesTrunc: 20, QtdCharDepoisTrunc: 20, TipoSimb: Tipo.VOID, Linhas: [141].
+------------------------------------------------------------
+Entrada: 92, Codigo: C01, Lexeme: parametroComIdentificadorMuito,
+QtdCharAntesTrunc: 49, QtdCharDepoisTrunc: 30, TipoSimb: Tipo.VOID, Linhas: [141, 146].
+------------------------------------------------------------
+Entrada: 93, Codigo: C01, Lexeme: variavelComIdentificadorMuitoM,
+QtdCharAntesTrunc: 48, QtdCharDepoisTrunc: 30, TipoSimb: Tipo.VOID, Linhas: [142, 147].
+------------------------------------------------------------
+Entrada: 94, Codigo: C01, Lexeme: variavel_com_sublinhado_123456,
+QtdCharAntesTrunc: 33, QtdCharDepoisTrunc: 30, TipoSimb: Tipo.VOID, Linhas: [143, 146].
+------------------------------------------------------------
+Entrada: 95, Codigo: C01, Lexeme: VARIAVELCOMCAIXA,
+QtdCharAntesTrunc: 16, QtdCharDepoisTrunc: 16, TipoSimb: Tipo.VOID, Linhas: [144].
+------------------------------------------------------------
+Entrada: 96, Codigo: C01, Lexeme: variavelcomcaixa,
+QtdCharAntesTrunc: 16, QtdCharDepoisTrunc: 16, TipoSimb: Tipo.VOID, Linhas: [145].
+------------------------------------------------------------
+Entrada: 97, Codigo: C01, Lexeme: testaCadeias,
+QtdCharAntesTrunc: 12, QtdCharDepoisTrunc: 12, TipoSimb: Tipo.VOID, Linhas: [151].
+------------------------------------------------------------
+Entrada: 98, Codigo: C01, Lexeme: curta,
+QtdCharAntesTrunc: 5, QtdCharDepoisTrunc: 5, TipoSimb: Tipo.VOID, Linhas: [152, 154, 158].
+------------------------------------------------------------
+Entrada: 99, Codigo: C01, Lexeme: longa,
+QtdCharAntesTrunc: 5, QtdCharDepoisTrunc: 5, TipoSimb: Tipo.VOID, Linhas: [152, 155, 159].
+------------------------------------------------------------
+Entrada: 100, Codigo: C01, Lexeme: c1,
+QtdCharAntesTrunc: 2, QtdCharDepoisTrunc: 2, TipoSimb: Tipo.VOID, Linhas: [153, 156, 160].
+------------------------------------------------------------
+Entrada: 101, Codigo: C01, Lexeme: c2,
+QtdCharAntesTrunc: 2, QtdCharDepoisTrunc: 2, TipoSimb: Tipo.VOID, Linhas: [153, 157, 161].
+------------------------------------------------------------
+Entrada: 102, Codigo: C04, Lexeme: "ABC",
+QtdCharAntesTrunc: 5, QtdCharDepoisTrunc: 5, TipoSimb: Tipo.STRING, Linhas: [154].
+------------------------------------------------------------
+Entrada: 103, Codigo: C04, Lexeme: "ESTA CADEIA POSSUI MAIS DE T",
+QtdCharAntesTrunc: 70, QtdCharDepoisTrunc: 30, TipoSimb: Tipo.STRING, Linhas: [155].
+------------------------------------------------------------
+Entrada: 104, Codigo: C05, Lexeme: 'A',
+QtdCharAntesTrunc: 3, QtdCharDepoisTrunc: 3, TipoSimb: Tipo.CHC, Linhas: [156].
+------------------------------------------------------------
+Entrada: 105, Codigo: C05, Lexeme: 'z',
+QtdCharAntesTrunc: 3, QtdCharDepoisTrunc: 3, TipoSimb: Tipo.CHC, Linhas: [157].
+------------------------------------------------------------
+Entrada: 106, Codigo: C04, Lexeme: "1234567890123456789012345678",
+QtdCharAntesTrunc: 52, QtdCharDepoisTrunc: 30, TipoSimb: Tipo.STRING, Linhas: [162].
+------------------------------------------------------------
+Entrada: 107, Codigo: C01, Lexeme: endFunctions,
+QtdCharAntesTrunc: 12, QtdCharDepoisTrunc: 12, TipoSimb: Tipo.VOID, Linhas: [166].
+------------------------------------------------------------
+Entrada: 108, Codigo: C01, Lexeme: endProgram,
+QtdCharAntesTrunc: 10, QtdCharDepoisTrunc: 10, TipoSimb: Tipo.VOID, Linhas: [167].
+------------------------------------------------------------

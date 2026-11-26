@@ -1,13 +1,14 @@
+from enum import Enum
+
 class Tipo(Enum):
-    PFO    #PONTO FLUTUANTE
-    INT    #INTEIRO
-    STRING #STRING
-    CHC    #CHARACTER
-    BOOL   #BOOLEANO
-    VOID   #VOID
-    APF    #ARRAY DE PONTO FLUTUANTE
-    AIN    #ARRAY DE INTEIRO
-    AST    #ARRAY DE STRING
-    ACH    #ARRAY DE CHARACTER
-    ABO    #ARRAY DE BOOLEANO
-    
+    PFO = "PFO"
+    INT = "INT"
+    STRING = "STRING"
+    CHC = "CHC"
+    BOOL = "BOOL"
+    VOID = "VOID"
+    APF = "APF"
+    AIN = "AIN"
+    AST = "AST"
+    ACH = "ACH"
+    ABO = "ABO"

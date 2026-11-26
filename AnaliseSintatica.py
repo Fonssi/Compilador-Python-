@@ -1,222 +1,49 @@
+import re
 
 class AnaliseSintatica:
+    def __init__(self, arquivo, lex, texto_fonte=None):
+        self.arquivo, self.lex, self.texto_fonte = arquivo, lex, texto_fonte
 
-    def __init__(self, arquivo, lex, texto_fonte):
-        self.arquivo = arquivo
-        self.lex = lex
-        self.texto_fonte = texto_fonte
-
-    # LE POR LINHA
-    def le_arquivo(self, tabel):
-
-        palavra = ""
-        linha_atual = 1
-        posicao = 0
-
-        aspas = False
-        comentario_geral = False
-
-        with open(self.arquivo, "r", encoding="utf-8") as arquivo:
-
-            for texto in arquivo:
-
-                self.texto_fonte = texto.rstrip("\n").rstrip("\r")
-
-                i = 0
-
-                while i < len(self.texto_fonte):
-
-                    atual = self.texto_fonte[i]
-
-                    if aspas:
-
-                        palavra += atual
-
-                        tamanho_antes = len(palavra)
-
-                        if tamanho_antes == 29:
-                            atual = '"'
-                            palavra += atual
-
-                        if atual == '"':
-                            self.lex.delimita_atomo(
-                                palavra, posicao, tabel, linha_atual
-                            )
-                            posicao += 1
-                            aspas = False
-
-                    else:
-
-                        if atual == '/':
-
-                            self.lex.delimita_atomo(
-                                palavra, posicao, tabel, linha_atual
-                            )
-
-                            if i + 1 < len(self.texto_fonte):
-
-                                if self.texto_fonte[i + 1] == '/':
-                                    break
-
-                                elif self.texto_fonte[i + 1] == '*':
-                                    comentario_geral = True
-
-                        if atual == '"':
-
-                            palavra += atual
-                            aspas = True
-
-                            tamanho_antes = len(palavra)
-
-                        elif atual in [
-                            ';', '(', ')', '[', ']', '{',
-                            '}', '#', '%', ',', '?'
-                        ]:
-
-                            self.lex.delimita_atomo(
-                                palavra, posicao, tabel, linha_atual
-                            )
-                            posicao += 1
-
-                            palavra += atual
-
-                            self.lex.delimita_atomo(
-                                palavra, posicao, tabel, linha_atual
-                            )
-
-                            posicao += 1
-                            tamanho_antes = len(palavra)
-
-                        elif atual != ' ':
-
-                            palavra += atual
-                            tamanho_antes = len(palavra)
-
-                        elif atual == ' ':
-
-                            self.lex.delimita_atomo(
-                                palavra, posicao, tabel, linha_atual
-                            )
-
-                            posicao += 1
-
-                        if i == len(self.texto_fonte) - 1:
-
-                            self.lex.delimita_atomo(
-                                palavra, posicao, tabel, linha_atual
-                            )
-
-                            posicao += 1
-
-                    i += 1
-
-                linha_atual += 1
-
-        print(self.lex.get_palavras())
-
-    # ADICIONA ELEMENTOS NA TABELA DE SIMBOLOS
-    def adiciona_TABSIMB(self, tabela, tabela_res, simbolos_atomo):
-
-        tabela.set_simbolos_atomo(simbolos_atomo)
-
-        ta_na_tabela = True
-
-        for atomo in self.lex.get_atomos_lex():
-
-            if not tabela_res.reservado(atomo.get_tokens()):
-
-                linha = [atomo.get_linha()]
-
-                tabela.add_na_tabela(
-                    atomo,
-                    atomo.get_linha(),
-                    linha
-                )
-
-                print("primeiro simbolo adicionado\n")
-
-    # GERA RELATÓRIO .TAB
-    def relatorio_TAB(self, nome_arq, tabela):
-
-        nome_arq = nome_arq + ".TAB"
-
-        cabecalho = (
-            "Código de Equipe: 01"
-            "\nComponentes:\n"
-            "\tJoão Pereira Paulo de Araújo;\tjoao.santos6@aln.senaicimatec.edu.br;\t(71) 99227-7943;\n"
-            "\tLuccas Pereira de Pino;\tluccas.pino@aln.senaicimatec.edu.br;\t(71) 99903-8453\n"
-            "\tMilton Kiefer de Albuquerque Mello;\tmilton.mello@aln.senaicimatec.edu.br;\t(71) 99247-8410\n"
-            "\tPedro Henrique Araújo Fonseca;\tpedro.f@aln.senaicimatec.edu.br;\t71 99936-2268\n\n"
-            "RELATÓRIO TABELA DE SIMBOLOS. Texto Fonte analisado: "
-            + nome_arq + "\n\n"
-        )
-
-        with open(nome_arq, "w", encoding="utf-8") as w:
-
-            w.write(cabecalho)
-
-            for simbolo in tabela.get_simbolos_atomo():
-
-                w.write(
-                    f"Entrada: {simbolo.get_entrada()}, "
-                    f"Codigo: {simbolo.get_codigo()}, "
-                    f"Lexeme: {simbolo.get_lexeme()},\n"
-                )
-
-                w.write(
-                    f"QtdChatAntesTrunc: {simbolo.get_qtd_chat_antes_trunc()}, "
-                    f"QtdCharDepoisTrunc: {simbolo.get_qtd_char_depois_trunc()},\n"
-                )
-
-                w.write(
-                    f"TipoSimb: {simbolo.get_tipo_simb()}, Linhas: {{"
-                )
-
-                for j, linha in enumerate(simbolo.get_linhas()):
-
-                    w.write(f" {linha} ")
-
-                    if j >= 5:
+    def leArquivo(self, tabela):
+        em_bloco = False
+        with open(self.arquivo, "r", encoding="utf-8") as f:
+            for numero, linha in enumerate(f, 1):
+                i = 0; limpa = ""; em_string = False
+                while i < len(linha):
+                    if em_bloco:
+                        fim = linha.find("*/", i)
+                        if fim < 0: i = len(linha)
+                        else: em_bloco = False; i = fim + 2
+                    elif not em_string and linha.startswith("/*", i):
+                        em_bloco = True; i += 2
+                    elif not em_string and linha.startswith("//", i):
                         break
+                    else:
+                        c = linha[i]; limpa += c
+                        if c == '"' and (i == 0 or linha[i-1] != "\\\\"): em_string = not em_string
+                        i += 1
+                self.lex.tokenizar(limpa, numero, tabela)
+        if em_bloco: print("Aviso: comentário de bloco não foi fechado.")
 
-                w.write("}.\n")
-                w.write("--------------------------------------------\n")
+    def le_arquivo(self, tabela): return self.leArquivo(tabela)
+    def getLex(self): return self.lex
 
-    # GERA RELATÓRIO .LEX
-def relatorio_LEX(self, nome_arq, tabela):
+    def adicionaTABSIMB(self, tabela, tabela_res, simbolos_atomo=None):
+        tabela.set_simbolos_atomo(simbolos_atomo if simbolos_atomo is not None else [])
+        for a in self.lex.getAtomosLex():
+            if a.cod.startswith("C"):
+                tabela.add_na_tabela(a, len(tabela.getSimbolosAtomo()) + 1, [a.linha])
 
-    nome_arq = nome_arq + ".LEX"
+    def relatorioTAB(self, nome_arq, tabela):
+        with open(nome_arq + ".TAB", "w", encoding="utf-8") as w:
+            w.write("RELATÓRIO DA TABELA DE SÍMBOLOS\nTexto fonte analisado: " + self.arquivo + "\n\n")
+            for s in tabela.get_simbolos_atomo():
+                w.write(f"Entrada: {s.entrada}, Codigo: {s.codigo}, Lexeme: {s.lexeme},\n")
+                w.write(f"QtdCharAntesTrunc: {s.qtdChatAntesTrunc}, QtdCharDepoisTrunc: {s.qtdCharDepoisTrunc}, TipoSimb: {s.tipoSimb}, Linhas: {s.linhas}.\n")
+                w.write("-" * 60 + "\n")
 
-    cabecalho = (
-        "Código da Equipe: 01\n"
-        "Componentes:\n"
-        "João Pereira Paulo de Araújo; joao.araujo6@aln.senaicimatec.edu.br; (71)98159-2014\n"
-        "Pedro Fonseca Medrado; pedro.fonseca@aln.senaicimatec.edu.br; (71)98317-7541\n"
-        "Ulisses Rodrigues Telles Veiga; ulisses.veiga@aln.senaicimatec.edu.br; (71)99670-1425\n"
-        "Vinicius Sousa Fernandes; vinicius.fernandes@aln.senaicimatec.edu.br; (71)98604-8021\n\n"
-        "RELATÓRIO DA TABELA DE SÍMBOLOS. "
-        "Texto fonte analisado: " + nome_arq + "\n\n"
-    )
-
-    with open(nome_arq, "w", encoding="utf-8") as w:
-
-        w.write(cabecalho)
-
-        for simbolo in tabela.get_simbolos_atomo():
-
-            # Formata as linhas em uma tupla
-            linhas = ", ".join(
-                str(linha) for linha in simbolo.get_linhas()
-            )
-
-            w.write(
-                f"Entrada: {simbolo.get_entrada()}, "
-                f"Código: {simbolo.get_codigo()}, "
-                f"Lexeme: {simbolo.get_lexeme()}, "
-                f"QtdCharsAntesTrunc: {simbolo.get_qtd_chat_antes_trunc()}, "
-                f"QtdCharDepoisTrunc: {simbolo.get_qtd_char_depois_trunc()}, "
-                f"TipoSimb: {simbolo.get_tipo_simb()}, "
-                f"Linhas: ({linhas}).\n"
-            )
-
-            w.write("----------------------------------------------------------------\n")
+    def relatorioLEX(self, nome_arq, tabela=None):
+        with open(nome_arq + ".LEX", "w", encoding="utf-8") as w:
+            w.write("RELATÓRIO LÉXICO\nTexto fonte analisado: " + self.arquivo + "\n\n")
+            for a in self.lex.getAtomosLex():
+                w.write(f"Tipo: {a.tipo}, Lexeme: {a.tokens}, Código: {a.cod}, Índice na tabela: {a.indiceTabSimb}, Linha: {a.linha}, Antes trunc.: {a.qtdChatAntesTrunc}, Depois trunc.: {a.qtdChatDepoisTrunc}\n")

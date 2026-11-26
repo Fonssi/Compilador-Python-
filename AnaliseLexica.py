@@ -1,178 +1,41 @@
+import re
+from Atomo import Atomo
+from Tipo import Tipo
+
 class AnaliseLexica:
-
-    def __init__(self, atomos_lex):
-        self.atomos_lex = atomos_lex
+    def __init__(self, atomos_lex=None):
+        self.atomos_lex = atomos_lex if atomos_lex is not None else []
         self.palavras = []
+    def setAtomosLex(self, itens): self.atomos_lex = itens
+    def get_atomos_lex(self): return self.atomos_lex
+    def getAtomosLex(self): return self.atomos_lex
+    def get_palavras(self): return self.palavras
+    def getPalavras(self): return self.palavras
+    def setPalavras(self, itens): self.palavras = itens
 
-    def delimita_atomo(self, palavra, posicao, tabel, linha_atual):
-        tamanho_antes = len(palavra)
-
-        palavra = self.truncamento(palavra)
-
-        self.cria_atomo(
-            palavra,
-            posicao,
-            linha_atual,
-            tabel,
-            tamanho_antes,
-            len(palavra)
-        )
-
-        palavra = ""
-
-        tamanho_antes = 0
-        posicao += 1
-
-    def cria_atomo(self, palavra, posicao, linha, tabel,
-                   tamanho_antes, tamanho_depois):
-
-        atomo = palavra.upper()
-
-        atomo = tabel.confere_invalidos(atomo)
-
-        self.palavras.append(atomo)
-
-        padrao_char = r"'[A-Z]'"
-        padrao_real = r"\d+\.\d+([E][-+]?\d+)?"
-        padrao_variavel = r"[\w_]+"
-        padrao_nom_programa = r"[A-Z]+\d*"
-        underline = r"_+"
-
-        padrao_string = r'"[^"]*"'
-        padrao_int = r"\d+$"
-
-        if tabel.reservado(atomo):
-
-            a = Atomo()
-            a.tokens = atomo
-            a.cod = tabel.get_cod(atomo)
-            a.tipo = Tipo.VOI
-            a.linha = linha
-            a.indice_tab_simb = 0
-
-            a.qtd_chat_antes_trunc = tamanho_antes
-            a.qtd_chat_depois_trunc = tamanho_depois
-
-            self.atomos_lex.append(a)
-
-        elif self.encontra_padrao(atomo, padrao_string):
-
-            a = Atomo()
-            a.tokens = atomo
-            a.cod = tabel.get_cod("CONSCADEIA")
-            a.tipo = Tipo.STRING
-            a.linha = linha
-            a.indice_tab_simb = 0
-
-            a.qtd_chat_antes_trunc = tamanho_antes
-            a.qtd_chat_depois_trunc = tamanho_depois
-
-            self.atomos_lex.append(a)
-
-        elif self.encontra_padrao(atomo, padrao_char):
-
-            a = Atomo()
-            a.tokens = atomo
-            a.cod = tabel.get_cod("CONSCARACTER")
-            a.tipo = Tipo.CHC
-            a.linha = linha
-            a.indice_tab_simb = 0
-
-            a.qtd_chat_antes_trunc = tamanho_antes
-            a.qtd_chat_depois_trunc = tamanho_depois
-
-            self.atomos_lex.append(a)
-
-        elif self.encontra_padrao_string_completa(atomo, padrao_int, True):
-
-            a = Atomo()
-            a.tokens = atomo
-            a.cod = tabel.get_cod("CONSINTEIRO")
-            a.tipo = Tipo.INT
-            a.linha = linha
-            a.indice_tab_simb = 0
-
-            a.qtd_chat_antes_trunc = tamanho_antes
-            a.qtd_chat_depois_trunc = tamanho_depois
-
-            self.atomos_lex.append(a)
-
-        elif self.encontra_padrao_string_completa(atomo, padrao_real, True):
-
-            a = Atomo()
-            a.tokens = atomo
-            a.cod = tabel.get_cod("CONSREAL")
-            a.tipo = Tipo.PFO
-            a.linha = linha
-            a.indice_tab_simb = 0
-
-            a.qtd_chat_antes_trunc = tamanho_antes
-            a.qtd_chat_depois_trunc = tamanho_depois
-
-            self.atomos_lex.append(a)
-
-        elif self.encontra_padrao(atomo, padrao_variavel):
-
-            a = Atomo()
-            a.tokens = atomo
-            a.cod = tabel.get_cod("VARIAVEL")
-            a.tipo = Tipo.VOI
-            a.linha = linha
-            a.indice_tab_simb = 0
-
-            a.qtd_chat_antes_trunc = tamanho_antes
-            a.qtd_chat_depois_trunc = tamanho_depois
-
-            self.atomos_lex.append(a)
-
-        print(atomo)
-
-    def truncamento(self, palavra):
-
-        if len(palavra) >= 30:
-
-            if palavra[0] == '"':
-                palavra = palavra[:29] + '"'
-                return palavra
-
+    def tokenizar(self, texto, linha, tabela):
+        # Comentários já são removidos pelo analisador de linhas.
+        padrao = re.compile(r'"[^"\\n]*"|\'[A-Za-z]\'|(?:\d+\.\d+(?:[eE][+-]?\d+)?|\d+[eE][+-]?\d+)|\d+|[A-Za-z_ÁÉ][A-Za-z0-9_ÁÉ]*|:=|==|!=|<=|>=|[;,:?()\[\]{}+*/%#<>=-]')
+        for m in padrao.finditer(texto):
+            original = m.group(0)
+            antes = len(original)
+            token = original[:30]
+            if len(original) > 30 and original.startswith('"'):
+                token = original[:29] + '"'
+            elif len(original) > 30:
+                token = original[:30]
+            low = token.lower()
+            if low in tabela.palavrasReservadas:
+                codigo = tabela.getCod(low); tipo = Tipo.VOID
+            elif token.startswith('"'):
+                codigo = "C04"; tipo = Tipo.STRING
+            elif token.startswith("'"):
+                codigo = "C05"; tipo = Tipo.CHC
+            elif re.fullmatch(r"\d+", token):
+                codigo = "C06"; tipo = Tipo.INT
+            elif re.fullmatch(r"(?:\d+\.\d+(?:[eE][+-]?\d+)?|\d+[eE][+-]?\d+)", token):
+                codigo = "C07"; tipo = Tipo.PFO
             else:
-                return palavra[:30]
-
-        return palavra
-
-    @staticmethod
-    def encontra_padrao(palavra, padrao_atual):
-
-        if re.search(padrao_atual, palavra):
-            print("\nO padrão foi encontrado\n")
-            return True
-
-        return False
-
-    @staticmethod
-    def encontra_padrao_string(texto, padrao_atual):
-
-        resultado = re.search(padrao_atual, texto)
-
-        if resultado:
-            print("\nO padrão de STRING foi encontrado\n")
-            return resultado.group()
-
-        return None
-
-    @staticmethod
-    def encontra_padrao_string_completa(palavra, padrao_int, string_toda):
-
-        if string_toda:
-            palavras = palavra.split()
-
-            for word in palavras:
-                if re.fullmatch(padrao_int, word):
-                    print("\nO padrão de INT foi encontrado\n")
-                    return True
-                else:
-                    return False
-
-            return True
-
-        return False
+                codigo = "C01"; tipo = Tipo.VOID
+            a = Atomo(tipo, token, codigo, 0, linha, antes, len(token))
+            self.atomos_lex.append(a); self.palavras.append(token)
