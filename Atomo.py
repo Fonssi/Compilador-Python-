@@ -1,5 +1,3 @@
-from Tipo import Tipo
-
 class Atomo:
     def __init__(
         self,

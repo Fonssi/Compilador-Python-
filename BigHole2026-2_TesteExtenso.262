@@ -1,0 +1,208 @@
+/* ============================================================
+   BIGHOLE2026-2 - ARQUIVO EXTENSO DE TESTE LEXICO / SINTATICO
+   Objetivos:
+   - testar palavras e simbolos reservados;
+   - testar identificadores e tabela de simbolos;
+   - testar diferenca entre maiusculas/minusculas;
+   - testar constantes inteiras, reais, strings e caracteres;
+   - testar operadores, delimitadores, comentarios e linhas;
+   - testar truncagem no limite de 30 caracteres.
+   ============================================================ */
+
+PrOgRaM ProjetoTeste2026
+
+/* -------------------- DECLARACOES -------------------- */
+DeClArAtIoNs
+
+varType integer: contador, indice, total, valor2
+;
+varType real: altura, peso, media, taxa
+;
+varType string: nome, mensagem, descricao
+;
+varType boolean: ativo, terminou, valido
+;
+varType character: inicial, codigo
+;
+varType void: semRetorno
+;
+varType integer []: numeros[10], amostras[25], buffer[100]
+;
+varType real []: medidas[5], resultados[12]
+;
+varType string []: textos[8]
+;
+varType boolean []: estados[4]
+;
+varType character []: letras[26]
+;
+varType integer: IdentificadorComNomeExatamenteMaiorQueTrintaCaracteresABC
+;
+varType integer: identificador_com_sublinhado_123
+;
+varType integer: NomeComCaixaMista, nomecomcaixamista
+;
+varType real: constanteGrande = 1234567890123456789012345678901234567890
+
+endDeclarations
+
+/* -------------------- FUNCOES -------------------- */
+functions
+
+funcType integer: soma(paramType integer: a, b; paramType integer: c) {
+    varType integer: resultado
+    resultado := a + b + c
+    print resultado
+    return resultado
+} endFunction
+;
+funcType real: calculaMedia(paramType real: n1, n2, n3) {
+    varType real: resultadoMedia
+    resultadoMedia := (n1 + n2 + n3) / 3.0
+    print resultadoMedia
+    return resultadoMedia
+} endFunction
+;
+funcType boolean: verificaLimite(paramType integer: valor) {
+    if (valor >= 0)
+        return true
+    else
+        return false
+    endIf
+} endFunction
+;
+funcType void: demonstraComandos(paramType integer: limite; paramType string: rotulo) {
+    varType integer: i, acumulador
+    varType real: r
+    varType string: textoLocal
+    varType character: letraLocal
+    varType boolean: condicao
+
+    i := 0
+    acumulador := 0
+    r := 10.25
+    textoLocal := "TESTE DE CADEIA COM ESPACOS 123"
+    letraLocal := 'Z'
+    condicao := true
+
+    while (i < limite)
+    {
+        acumulador := acumulador + i
+        i := i + 1
+        print acumulador
+    } endWhile
+
+    if (condicao == true)
+    {
+        print rotulo
+        print textoLocal
+        print letraLocal
+    }
+    else
+    {
+        print "CONDICAO FALSA"
+        break
+    } endIf
+
+    if (acumulador != 0)
+        print acumulador
+    else
+        print 0
+    endIf
+
+    if (r # 0.0)
+        print r
+    endIf
+
+    return
+} endFunction
+;
+funcType integer: testaArrays(paramType integer: pos) {
+    varType integer: local[1]
+    local[0] := numeros[pos]
+    numeros[1] := local[0] * 2
+    amostras[2] := numeros[1] % 3
+    return amostras[2]
+} endFunction
+;
+funcType real: testaExpressoes(paramType real: x, y) {
+    varType real: a, b, c
+    a := -x
+    b := +y
+    c := (a + b) * (a - b) / 2.0
+    c := c + 1.25e10
+    c := c - 9.5e-3
+    c := c * 7.0e+2
+    c := c / 2.5
+    print c
+    return c
+} endFunction
+;
+funcType void: testaIdentificadores(paramType integer: parametroComIdentificadorMuitoMuitoLongo123456789) {
+    varType integer: variavelComIdentificadorMuitoMuitoLongo123456789
+    varType integer: variavel_com_sublinhado_123456789
+    VARIAVELCOMCAIXA := 1
+    variavelcomcaixa := 2
+    variavel_com_sublinhado_123456789 := parametroComIdentificadorMuitoMuitoLongo123456789
+    print variavelComIdentificadorMuitoMuitoLongo123456789
+    return
+} endFunction
+;
+funcType void: testaCadeias() {
+    varType string: curta, longa
+    varType character: c1, c2
+    curta := "ABC"
+    longa := "ESTA CADEIA POSSUI MAIS DE TRINTA CARACTERES PARA TESTAR A TRUNCAGEM"
+    c1 := 'A'
+    c2 := 'z'
+    print curta
+    print longa
+    print c1
+    print c2
+    print "12345678901234567890123456789012345678901234567890"
+    return
+} endFunction
+
+endFunctions
+endProgram
+
+/* -------------------- FIM DOS CASOS PRINCIPAIS -------------------- */
+
+/* Comentario de bloco com varias linhas.
+   Identificadores aqui dentro nao devem entrar na tabela:
+   NAO_E_VARIAVEL, funcaoFantasma, 12345, "TEXTO".
+*/
+
+/* -------------------- SEQUENCIA DE TOKENS LEXICOS -------------------- */
+/* A linha abaixo exercita palavras reservadas em caixa variada:
+   boolean break character declarations else endDeclarations
+   endFunction endIf endProgram endWhile false functions funcType
+   if integer paramType print program real return string true
+   varType void while
+*/
+
+/* Simbolos de pontuacao e operadores:
+   ; , : := ( ) [ ] { }
+   + - * / % == != # < <= > >=
+*/
+
+/* Constantes e identificadores adicionais para o lexer:
+   0 1 9 10 999999999999999999999999999999999999
+   0.0 1.25 123456.789 1.0e10 2.5e-3 9.9e+8
+   "CADEIA SIMPLES 123" 'Q'
+   Alpha alpha ALPHA
+   nome_1 nome__2 _inicio final_
+*/
+
+/* Comentario de linha: os tokens seguintes nesta linha devem ser ignorados
+   IGNORAR_ISTO 999 "NAO LER" := + - */
+
+/* Caracteres fora do alfabeto da linguagem, como @ e !, devem ser
+   filtrados conforme a regra de primeiro nivel. O teste abaixo verifica
+   que o caractere invalido nao precisa funcionar como delimitador:
+   FILTRO@DE@CARACTERES
+*/
+
+/* Fim do arquivo de teste.
+   O comentario esta corretamente fechado.
+*/
