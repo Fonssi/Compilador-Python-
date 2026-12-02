@@ -1,5 +1,6 @@
 from enum import Enum
 
+# Lista os tipos simbolicos reconhecidos pelo compilador.
 class Tipo(Enum):
     PFO = "PFO"
     INT = "INT"
