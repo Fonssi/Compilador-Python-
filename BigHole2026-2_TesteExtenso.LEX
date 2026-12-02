@@ -1,578 +1,655 @@
 RELATÓRIO LÉXICO
 Texto fonte analisado: C:\Users\danie\Compilador-Python-\BigHole2026-2_TesteExtenso.262
 
-Tipo: Tipo.VOID, Lexeme: PrOgRaM, Código: A19, Índice na tabela: 0, Linha: 12, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: ProjetoTeste2026, Código: C01, Índice na tabela: 1, Linha: 12, Antes trunc.: 16, Depois trunc.: 16
-Tipo: Tipo.VOID, Lexeme: DeClArAtIoNs, Código: A04, Índice na tabela: 0, Linha: 15, Antes trunc.: 12, Depois trunc.: 12
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 17, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 17, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 17, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: contador, Código: C01, Índice na tabela: 3, Linha: 17, Antes trunc.: 8, Depois trunc.: 8
-Tipo: Tipo.VOID, Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 17, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: indice, Código: C01, Índice na tabela: 4, Linha: 17, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 17, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: total, Código: C01, Índice na tabela: 5, Linha: 17, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 17, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: valor2, Código: C01, Índice na tabela: 6, Linha: 17, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 18, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 19, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: real, Código: A20, Índice na tabela: 0, Linha: 19, Antes trunc.: 4, Depois trunc.: 4
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 19, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: altura, Código: C01, Índice na tabela: 7, Linha: 19, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 19, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: peso, Código: C01, Índice na tabela: 8, Linha: 19, Antes trunc.: 4, Depois trunc.: 4
-Tipo: Tipo.VOID, Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 19, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: media, Código: C01, Índice na tabela: 9, Linha: 19, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 19, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: taxa, Código: C01, Índice na tabela: 10, Linha: 19, Antes trunc.: 4, Depois trunc.: 4
-Tipo: Tipo.VOID, Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 20, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 21, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: string, Código: A22, Índice na tabela: 0, Linha: 21, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 21, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: nome, Código: C01, Índice na tabela: 11, Linha: 21, Antes trunc.: 4, Depois trunc.: 4
-Tipo: Tipo.VOID, Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 21, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: mensagem, Código: C01, Índice na tabela: 12, Linha: 21, Antes trunc.: 8, Depois trunc.: 8
-Tipo: Tipo.VOID, Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 21, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: descricao, Código: C01, Índice na tabela: 13, Linha: 21, Antes trunc.: 9, Depois trunc.: 9
-Tipo: Tipo.VOID, Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 22, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 23, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: boolean, Código: A01, Índice na tabela: 0, Linha: 23, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 23, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ativo, Código: C01, Índice na tabela: 14, Linha: 23, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 23, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: terminou, Código: C01, Índice na tabela: 15, Linha: 23, Antes trunc.: 8, Depois trunc.: 8
-Tipo: Tipo.VOID, Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 23, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: valido, Código: C01, Índice na tabela: 16, Linha: 23, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 24, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 25, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: character, Código: A03, Índice na tabela: 0, Linha: 25, Antes trunc.: 9, Depois trunc.: 9
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 25, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: inicial, Código: C01, Índice na tabela: 17, Linha: 25, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 25, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: codigo, Código: C01, Índice na tabela: 18, Linha: 25, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 26, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 27, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: void, Código: A25, Índice na tabela: 0, Linha: 27, Antes trunc.: 4, Depois trunc.: 4
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 27, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: semRetorno, Código: C01, Índice na tabela: 19, Linha: 27, Antes trunc.: 10, Depois trunc.: 10
-Tipo: Tipo.VOID, Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 28, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 29, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 29, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 29, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 29, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 29, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: numeros, Código: C01, Índice na tabela: 20, Linha: 29, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 29, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.INT, Lexeme: 10, Código: C06, Índice na tabela: 21, Linha: 29, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 29, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 29, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: amostras, Código: C01, Índice na tabela: 22, Linha: 29, Antes trunc.: 8, Depois trunc.: 8
-Tipo: Tipo.VOID, Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 29, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.INT, Lexeme: 25, Código: C06, Índice na tabela: 23, Linha: 29, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 29, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 29, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: buffer, Código: C01, Índice na tabela: 24, Linha: 29, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 29, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.INT, Lexeme: 100, Código: C06, Índice na tabela: 25, Linha: 29, Antes trunc.: 3, Depois trunc.: 3
-Tipo: Tipo.VOID, Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 29, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 30, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 31, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: real, Código: A20, Índice na tabela: 0, Linha: 31, Antes trunc.: 4, Depois trunc.: 4
-Tipo: Tipo.VOID, Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 31, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 31, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 31, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: medidas, Código: C01, Índice na tabela: 26, Linha: 31, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 31, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.INT, Lexeme: 5, Código: C06, Índice na tabela: 27, Linha: 31, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 31, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 31, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: resultados, Código: C01, Índice na tabela: 28, Linha: 31, Antes trunc.: 10, Depois trunc.: 10
-Tipo: Tipo.VOID, Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 31, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.INT, Lexeme: 12, Código: C06, Índice na tabela: 29, Linha: 31, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 31, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 32, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 33, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: string, Código: A22, Índice na tabela: 0, Linha: 33, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 33, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 33, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 33, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: textos, Código: C01, Índice na tabela: 30, Linha: 33, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 33, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.INT, Lexeme: 8, Código: C06, Índice na tabela: 31, Linha: 33, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 33, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 34, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 35, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: boolean, Código: A01, Índice na tabela: 0, Linha: 35, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 35, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 35, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 35, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: estados, Código: C01, Índice na tabela: 32, Linha: 35, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 35, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.INT, Lexeme: 4, Código: C06, Índice na tabela: 33, Linha: 35, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 35, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 36, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 37, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: character, Código: A03, Índice na tabela: 0, Linha: 37, Antes trunc.: 9, Depois trunc.: 9
-Tipo: Tipo.VOID, Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 37, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 37, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 37, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: letras, Código: C01, Índice na tabela: 34, Linha: 37, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 37, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.INT, Lexeme: 26, Código: C06, Índice na tabela: 35, Linha: 37, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 37, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 38, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 39, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 39, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 39, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: IdentificadorComNomeExatamente, Código: C01, Índice na tabela: 36, Linha: 39, Antes trunc.: 57, Depois trunc.: 30
-Tipo: Tipo.VOID, Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 40, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 41, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 41, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 41, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: identificador_com_sublinhado_1, Código: C01, Índice na tabela: 37, Linha: 41, Antes trunc.: 32, Depois trunc.: 30
-Tipo: Tipo.VOID, Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 42, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 43, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 43, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 43, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: NomeComCaixaMista, Código: C01, Índice na tabela: 38, Linha: 43, Antes trunc.: 17, Depois trunc.: 17
-Tipo: Tipo.VOID, Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 43, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: nomecomcaixamista, Código: C01, Índice na tabela: 39, Linha: 43, Antes trunc.: 17, Depois trunc.: 17
-Tipo: Tipo.VOID, Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 44, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 45, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: real, Código: A20, Índice na tabela: 0, Linha: 45, Antes trunc.: 4, Depois trunc.: 4
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 45, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: constanteGrande, Código: C01, Índice na tabela: 40, Linha: 45, Antes trunc.: 15, Depois trunc.: 15
-Tipo: Tipo.VOID, Lexeme: =, Código: C01, Índice na tabela: 41, Linha: 45, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.INT, Lexeme: 123456789012345678901234567890, Código: C06, Índice na tabela: 42, Linha: 45, Antes trunc.: 40, Depois trunc.: 30
-Tipo: Tipo.VOID, Lexeme: endDeclarations, Código: C01, Índice na tabela: 43, Linha: 47, Antes trunc.: 15, Depois trunc.: 15
-Tipo: Tipo.VOID, Lexeme: functions, Código: A13, Índice na tabela: 0, Linha: 50, Antes trunc.: 9, Depois trunc.: 9
-Tipo: Tipo.VOID, Lexeme: funcType, Código: C01, Índice na tabela: 44, Linha: 52, Antes trunc.: 8, Depois trunc.: 8
-Tipo: Tipo.VOID, Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 52, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 52, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: soma, Código: C01, Índice na tabela: 45, Linha: 52, Antes trunc.: 4, Depois trunc.: 4
-Tipo: Tipo.VOID, Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 52, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: paramType, Código: C01, Índice na tabela: 46, Linha: 52, Antes trunc.: 9, Depois trunc.: 9
-Tipo: Tipo.VOID, Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 52, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 52, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: a, Código: C01, Índice na tabela: 47, Linha: 52, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 52, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: b, Código: C01, Índice na tabela: 48, Linha: 52, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 52, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: paramType, Código: C01, Índice na tabela: 46, Linha: 52, Antes trunc.: 9, Depois trunc.: 9
-Tipo: Tipo.VOID, Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 52, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 52, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 52, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 52, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: {, Código: B10, Índice na tabela: 0, Linha: 52, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 53, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 53, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 53, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: resultado, Código: C01, Índice na tabela: 50, Linha: 53, Antes trunc.: 9, Depois trunc.: 9
-Tipo: Tipo.VOID, Lexeme: resultado, Código: C01, Índice na tabela: 50, Linha: 54, Antes trunc.: 9, Depois trunc.: 9
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 54, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: a, Código: C01, Índice na tabela: 47, Linha: 54, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: +, Código: B12, Índice na tabela: 0, Linha: 54, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: b, Código: C01, Índice na tabela: 48, Linha: 54, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: +, Código: B12, Índice na tabela: 0, Linha: 54, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 54, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 55, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: resultado, Código: C01, Índice na tabela: 50, Linha: 55, Antes trunc.: 9, Depois trunc.: 9
-Tipo: Tipo.VOID, Lexeme: return, Código: A21, Índice na tabela: 0, Linha: 56, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: resultado, Código: C01, Índice na tabela: 50, Linha: 56, Antes trunc.: 9, Depois trunc.: 9
-Tipo: Tipo.VOID, Lexeme: }, Código: B11, Índice na tabela: 0, Linha: 57, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: endFunction, Código: C01, Índice na tabela: 51, Linha: 57, Antes trunc.: 11, Depois trunc.: 11
-Tipo: Tipo.VOID, Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 58, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: funcType, Código: C01, Índice na tabela: 44, Linha: 59, Antes trunc.: 8, Depois trunc.: 8
-Tipo: Tipo.VOID, Lexeme: real, Código: A20, Índice na tabela: 0, Linha: 59, Antes trunc.: 4, Depois trunc.: 4
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 59, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: calculaMedia, Código: C01, Índice na tabela: 52, Linha: 59, Antes trunc.: 12, Depois trunc.: 12
-Tipo: Tipo.VOID, Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 59, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: paramType, Código: C01, Índice na tabela: 46, Linha: 59, Antes trunc.: 9, Depois trunc.: 9
-Tipo: Tipo.VOID, Lexeme: real, Código: A20, Índice na tabela: 0, Linha: 59, Antes trunc.: 4, Depois trunc.: 4
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 59, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: n1, Código: C01, Índice na tabela: 53, Linha: 59, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 59, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: n2, Código: C01, Índice na tabela: 54, Linha: 59, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 59, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: n3, Código: C01, Índice na tabela: 55, Linha: 59, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 59, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: {, Código: B10, Índice na tabela: 0, Linha: 59, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 60, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: real, Código: A20, Índice na tabela: 0, Linha: 60, Antes trunc.: 4, Depois trunc.: 4
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 60, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: resultadoMedia, Código: C01, Índice na tabela: 56, Linha: 60, Antes trunc.: 14, Depois trunc.: 14
-Tipo: Tipo.VOID, Lexeme: resultadoMedia, Código: C01, Índice na tabela: 56, Linha: 61, Antes trunc.: 14, Depois trunc.: 14
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 61, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 61, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: n1, Código: C01, Índice na tabela: 53, Linha: 61, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: +, Código: B12, Índice na tabela: 0, Linha: 61, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: n2, Código: C01, Índice na tabela: 54, Linha: 61, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: +, Código: B12, Índice na tabela: 0, Linha: 61, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: n3, Código: C01, Índice na tabela: 55, Linha: 61, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 61, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: /, Código: B15, Índice na tabela: 0, Linha: 61, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.PFO, Lexeme: 3.0, Código: C07, Índice na tabela: 57, Linha: 61, Antes trunc.: 3, Depois trunc.: 3
-Tipo: Tipo.VOID, Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 62, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: resultadoMedia, Código: C01, Índice na tabela: 56, Linha: 62, Antes trunc.: 14, Depois trunc.: 14
-Tipo: Tipo.VOID, Lexeme: return, Código: A21, Índice na tabela: 0, Linha: 63, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: resultadoMedia, Código: C01, Índice na tabela: 56, Linha: 63, Antes trunc.: 14, Depois trunc.: 14
-Tipo: Tipo.VOID, Lexeme: }, Código: B11, Índice na tabela: 0, Linha: 64, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: endFunction, Código: C01, Índice na tabela: 51, Linha: 64, Antes trunc.: 11, Depois trunc.: 11
-Tipo: Tipo.VOID, Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 65, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: funcType, Código: C01, Índice na tabela: 44, Linha: 66, Antes trunc.: 8, Depois trunc.: 8
-Tipo: Tipo.VOID, Lexeme: boolean, Código: A01, Índice na tabela: 0, Linha: 66, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 66, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: verificaLimite, Código: C01, Índice na tabela: 58, Linha: 66, Antes trunc.: 14, Depois trunc.: 14
-Tipo: Tipo.VOID, Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 66, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: paramType, Código: C01, Índice na tabela: 46, Linha: 66, Antes trunc.: 9, Depois trunc.: 9
-Tipo: Tipo.VOID, Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 66, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 66, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: valor, Código: C01, Índice na tabela: 59, Linha: 66, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 66, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: {, Código: B10, Índice na tabela: 0, Linha: 66, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: if, Código: A15, Índice na tabela: 0, Linha: 67, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 67, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: valor, Código: C01, Índice na tabela: 59, Linha: 67, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: >=, Código: B23, Índice na tabela: 0, Linha: 67, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.INT, Lexeme: 0, Código: C06, Índice na tabela: 60, Linha: 67, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 67, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: return, Código: A21, Índice na tabela: 0, Linha: 68, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: true, Código: A23, Índice na tabela: 0, Linha: 68, Antes trunc.: 4, Depois trunc.: 4
-Tipo: Tipo.VOID, Lexeme: else, Código: A05, Índice na tabela: 0, Linha: 69, Antes trunc.: 4, Depois trunc.: 4
-Tipo: Tipo.VOID, Lexeme: return, Código: A21, Índice na tabela: 0, Linha: 70, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: false, Código: A12, Índice na tabela: 0, Linha: 70, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: endIf, Código: C01, Índice na tabela: 61, Linha: 71, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: }, Código: B11, Índice na tabela: 0, Linha: 72, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: endFunction, Código: C01, Índice na tabela: 51, Linha: 72, Antes trunc.: 11, Depois trunc.: 11
-Tipo: Tipo.VOID, Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 73, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: funcType, Código: C01, Índice na tabela: 44, Linha: 74, Antes trunc.: 8, Depois trunc.: 8
-Tipo: Tipo.VOID, Lexeme: void, Código: A25, Índice na tabela: 0, Linha: 74, Antes trunc.: 4, Depois trunc.: 4
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 74, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: demonstraComandos, Código: C01, Índice na tabela: 62, Linha: 74, Antes trunc.: 17, Depois trunc.: 17
-Tipo: Tipo.VOID, Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 74, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: paramType, Código: C01, Índice na tabela: 46, Linha: 74, Antes trunc.: 9, Depois trunc.: 9
-Tipo: Tipo.VOID, Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 74, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 74, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: limite, Código: C01, Índice na tabela: 63, Linha: 74, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 74, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: paramType, Código: C01, Índice na tabela: 46, Linha: 74, Antes trunc.: 9, Depois trunc.: 9
-Tipo: Tipo.VOID, Lexeme: string, Código: A22, Índice na tabela: 0, Linha: 74, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 74, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: rotulo, Código: C01, Índice na tabela: 64, Linha: 74, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 74, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: {, Código: B10, Índice na tabela: 0, Linha: 74, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 75, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 75, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 75, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: i, Código: C01, Índice na tabela: 65, Linha: 75, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 75, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: acumulador, Código: C01, Índice na tabela: 66, Linha: 75, Antes trunc.: 10, Depois trunc.: 10
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 76, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: real, Código: A20, Índice na tabela: 0, Linha: 76, Antes trunc.: 4, Depois trunc.: 4
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 76, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: r, Código: C01, Índice na tabela: 67, Linha: 76, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 77, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: string, Código: A22, Índice na tabela: 0, Linha: 77, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 77, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: textoLocal, Código: C01, Índice na tabela: 68, Linha: 77, Antes trunc.: 10, Depois trunc.: 10
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 78, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: character, Código: A03, Índice na tabela: 0, Linha: 78, Antes trunc.: 9, Depois trunc.: 9
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 78, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: letraLocal, Código: C01, Índice na tabela: 69, Linha: 78, Antes trunc.: 10, Depois trunc.: 10
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 79, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: boolean, Código: A01, Índice na tabela: 0, Linha: 79, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 79, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: condicao, Código: C01, Índice na tabela: 70, Linha: 79, Antes trunc.: 8, Depois trunc.: 8
-Tipo: Tipo.VOID, Lexeme: i, Código: C01, Índice na tabela: 65, Linha: 81, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 81, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.INT, Lexeme: 0, Código: C06, Índice na tabela: 60, Linha: 81, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: acumulador, Código: C01, Índice na tabela: 66, Linha: 82, Antes trunc.: 10, Depois trunc.: 10
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 82, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.INT, Lexeme: 0, Código: C06, Índice na tabela: 60, Linha: 82, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: r, Código: C01, Índice na tabela: 67, Linha: 83, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 83, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.PFO, Lexeme: 10.25, Código: C07, Índice na tabela: 71, Linha: 83, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: textoLocal, Código: C01, Índice na tabela: 68, Linha: 84, Antes trunc.: 10, Depois trunc.: 10
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 84, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.STRING, Lexeme: "TESTE DE CADEIA COM ESPACOS ", Código: C04, Índice na tabela: 72, Linha: 84, Antes trunc.: 33, Depois trunc.: 30
-Tipo: Tipo.VOID, Lexeme: letraLocal, Código: C01, Índice na tabela: 69, Linha: 85, Antes trunc.: 10, Depois trunc.: 10
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 85, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.CHC, Lexeme: 'Z', Código: C05, Índice na tabela: 73, Linha: 85, Antes trunc.: 3, Depois trunc.: 3
-Tipo: Tipo.VOID, Lexeme: condicao, Código: C01, Índice na tabela: 70, Linha: 86, Antes trunc.: 8, Depois trunc.: 8
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 86, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: true, Código: A23, Índice na tabela: 0, Linha: 86, Antes trunc.: 4, Depois trunc.: 4
-Tipo: Tipo.VOID, Lexeme: while, Código: A26, Índice na tabela: 0, Linha: 88, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 88, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: i, Código: C01, Índice na tabela: 65, Linha: 88, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: <, Código: B20, Índice na tabela: 0, Linha: 88, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: limite, Código: C01, Índice na tabela: 63, Linha: 88, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 88, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: {, Código: B10, Índice na tabela: 0, Linha: 89, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: acumulador, Código: C01, Índice na tabela: 66, Linha: 90, Antes trunc.: 10, Depois trunc.: 10
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 90, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: acumulador, Código: C01, Índice na tabela: 66, Linha: 90, Antes trunc.: 10, Depois trunc.: 10
-Tipo: Tipo.VOID, Lexeme: +, Código: B12, Índice na tabela: 0, Linha: 90, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: i, Código: C01, Índice na tabela: 65, Linha: 90, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: i, Código: C01, Índice na tabela: 65, Linha: 91, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 91, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: i, Código: C01, Índice na tabela: 65, Linha: 91, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: +, Código: B12, Índice na tabela: 0, Linha: 91, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.INT, Lexeme: 1, Código: C06, Índice na tabela: 74, Linha: 91, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 92, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: acumulador, Código: C01, Índice na tabela: 66, Linha: 92, Antes trunc.: 10, Depois trunc.: 10
-Tipo: Tipo.VOID, Lexeme: }, Código: B11, Índice na tabela: 0, Linha: 93, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: endWhile, Código: C01, Índice na tabela: 75, Linha: 93, Antes trunc.: 8, Depois trunc.: 8
-Tipo: Tipo.VOID, Lexeme: if, Código: A15, Índice na tabela: 0, Linha: 95, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 95, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: condicao, Código: C01, Índice na tabela: 70, Linha: 95, Antes trunc.: 8, Depois trunc.: 8
-Tipo: Tipo.VOID, Lexeme: ==, Código: B17, Índice na tabela: 0, Linha: 95, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: true, Código: A23, Índice na tabela: 0, Linha: 95, Antes trunc.: 4, Depois trunc.: 4
-Tipo: Tipo.VOID, Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 95, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: {, Código: B10, Índice na tabela: 0, Linha: 96, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 97, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: rotulo, Código: C01, Índice na tabela: 64, Linha: 97, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 98, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: textoLocal, Código: C01, Índice na tabela: 68, Linha: 98, Antes trunc.: 10, Depois trunc.: 10
-Tipo: Tipo.VOID, Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 99, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: letraLocal, Código: C01, Índice na tabela: 69, Linha: 99, Antes trunc.: 10, Depois trunc.: 10
-Tipo: Tipo.VOID, Lexeme: }, Código: B11, Índice na tabela: 0, Linha: 100, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: else, Código: A05, Índice na tabela: 0, Linha: 101, Antes trunc.: 4, Depois trunc.: 4
-Tipo: Tipo.VOID, Lexeme: {, Código: B10, Índice na tabela: 0, Linha: 102, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 103, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.STRING, Lexeme: "CONDICAO FALSA", Código: C04, Índice na tabela: 76, Linha: 103, Antes trunc.: 16, Depois trunc.: 16
-Tipo: Tipo.VOID, Lexeme: break, Código: A02, Índice na tabela: 0, Linha: 104, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: }, Código: B11, Índice na tabela: 0, Linha: 105, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: endIf, Código: C01, Índice na tabela: 61, Linha: 105, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: if, Código: A15, Índice na tabela: 0, Linha: 107, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 107, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: acumulador, Código: C01, Índice na tabela: 66, Linha: 107, Antes trunc.: 10, Depois trunc.: 10
-Tipo: Tipo.VOID, Lexeme: !=, Código: B18, Índice na tabela: 0, Linha: 107, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.INT, Lexeme: 0, Código: C06, Índice na tabela: 60, Linha: 107, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 107, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 108, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: acumulador, Código: C01, Índice na tabela: 66, Linha: 108, Antes trunc.: 10, Depois trunc.: 10
-Tipo: Tipo.VOID, Lexeme: else, Código: A05, Índice na tabela: 0, Linha: 109, Antes trunc.: 4, Depois trunc.: 4
-Tipo: Tipo.VOID, Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 110, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.INT, Lexeme: 0, Código: C06, Índice na tabela: 60, Linha: 110, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: endIf, Código: C01, Índice na tabela: 61, Linha: 111, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: if, Código: A15, Índice na tabela: 0, Linha: 113, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 113, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: r, Código: C01, Índice na tabela: 67, Linha: 113, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: #, Código: B19, Índice na tabela: 0, Linha: 113, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.PFO, Lexeme: 0.0, Código: C07, Índice na tabela: 77, Linha: 113, Antes trunc.: 3, Depois trunc.: 3
-Tipo: Tipo.VOID, Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 113, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 114, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: r, Código: C01, Índice na tabela: 67, Linha: 114, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: endIf, Código: C01, Índice na tabela: 61, Linha: 115, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: return, Código: A21, Índice na tabela: 0, Linha: 117, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: }, Código: B11, Índice na tabela: 0, Linha: 118, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: endFunction, Código: C01, Índice na tabela: 51, Linha: 118, Antes trunc.: 11, Depois trunc.: 11
-Tipo: Tipo.VOID, Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 119, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: funcType, Código: C01, Índice na tabela: 44, Linha: 120, Antes trunc.: 8, Depois trunc.: 8
-Tipo: Tipo.VOID, Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 120, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 120, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: testaArrays, Código: C01, Índice na tabela: 78, Linha: 120, Antes trunc.: 11, Depois trunc.: 11
-Tipo: Tipo.VOID, Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 120, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: paramType, Código: C01, Índice na tabela: 46, Linha: 120, Antes trunc.: 9, Depois trunc.: 9
-Tipo: Tipo.VOID, Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 120, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 120, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: pos, Código: C01, Índice na tabela: 79, Linha: 120, Antes trunc.: 3, Depois trunc.: 3
-Tipo: Tipo.VOID, Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 120, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: {, Código: B10, Índice na tabela: 0, Linha: 120, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 121, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 121, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 121, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: local, Código: C01, Índice na tabela: 80, Linha: 121, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 121, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.INT, Lexeme: 1, Código: C06, Índice na tabela: 74, Linha: 121, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 121, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: local, Código: C01, Índice na tabela: 80, Linha: 122, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 122, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.INT, Lexeme: 0, Código: C06, Índice na tabela: 60, Linha: 122, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 122, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 122, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: numeros, Código: C01, Índice na tabela: 20, Linha: 122, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 122, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: pos, Código: C01, Índice na tabela: 79, Linha: 122, Antes trunc.: 3, Depois trunc.: 3
-Tipo: Tipo.VOID, Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 122, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: numeros, Código: C01, Índice na tabela: 20, Linha: 123, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 123, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.INT, Lexeme: 1, Código: C06, Índice na tabela: 74, Linha: 123, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 123, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 123, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: local, Código: C01, Índice na tabela: 80, Linha: 123, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 123, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.INT, Lexeme: 0, Código: C06, Índice na tabela: 60, Linha: 123, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 123, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: *, Código: B14, Índice na tabela: 0, Linha: 123, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.INT, Lexeme: 2, Código: C06, Índice na tabela: 81, Linha: 123, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: amostras, Código: C01, Índice na tabela: 22, Linha: 124, Antes trunc.: 8, Depois trunc.: 8
-Tipo: Tipo.VOID, Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 124, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.INT, Lexeme: 2, Código: C06, Índice na tabela: 81, Linha: 124, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 124, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 124, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: numeros, Código: C01, Índice na tabela: 20, Linha: 124, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 124, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.INT, Lexeme: 1, Código: C06, Índice na tabela: 74, Linha: 124, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 124, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: %, Código: B16, Índice na tabela: 0, Linha: 124, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.INT, Lexeme: 3, Código: C06, Índice na tabela: 82, Linha: 124, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: return, Código: A21, Índice na tabela: 0, Linha: 125, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: amostras, Código: C01, Índice na tabela: 22, Linha: 125, Antes trunc.: 8, Depois trunc.: 8
-Tipo: Tipo.VOID, Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 125, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.INT, Lexeme: 2, Código: C06, Índice na tabela: 81, Linha: 125, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 125, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: }, Código: B11, Índice na tabela: 0, Linha: 126, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: endFunction, Código: C01, Índice na tabela: 51, Linha: 126, Antes trunc.: 11, Depois trunc.: 11
-Tipo: Tipo.VOID, Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 127, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: funcType, Código: C01, Índice na tabela: 44, Linha: 128, Antes trunc.: 8, Depois trunc.: 8
-Tipo: Tipo.VOID, Lexeme: real, Código: A20, Índice na tabela: 0, Linha: 128, Antes trunc.: 4, Depois trunc.: 4
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 128, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: testaExpressoes, Código: C01, Índice na tabela: 83, Linha: 128, Antes trunc.: 15, Depois trunc.: 15
-Tipo: Tipo.VOID, Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 128, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: paramType, Código: C01, Índice na tabela: 46, Linha: 128, Antes trunc.: 9, Depois trunc.: 9
-Tipo: Tipo.VOID, Lexeme: real, Código: A20, Índice na tabela: 0, Linha: 128, Antes trunc.: 4, Depois trunc.: 4
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 128, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: x, Código: C01, Índice na tabela: 84, Linha: 128, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 128, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: y, Código: C01, Índice na tabela: 85, Linha: 128, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 128, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: {, Código: B10, Índice na tabela: 0, Linha: 128, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 129, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: real, Código: A20, Índice na tabela: 0, Linha: 129, Antes trunc.: 4, Depois trunc.: 4
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 129, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: a, Código: C01, Índice na tabela: 47, Linha: 129, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 129, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: b, Código: C01, Índice na tabela: 48, Linha: 129, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 129, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 129, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: a, Código: C01, Índice na tabela: 47, Linha: 130, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 130, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: -, Código: B13, Índice na tabela: 0, Linha: 130, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: x, Código: C01, Índice na tabela: 84, Linha: 130, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: b, Código: C01, Índice na tabela: 48, Linha: 131, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 131, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: +, Código: B12, Índice na tabela: 0, Linha: 131, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: y, Código: C01, Índice na tabela: 85, Linha: 131, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 132, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 132, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 132, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: a, Código: C01, Índice na tabela: 47, Linha: 132, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: +, Código: B12, Índice na tabela: 0, Linha: 132, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: b, Código: C01, Índice na tabela: 48, Linha: 132, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 132, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: *, Código: B14, Índice na tabela: 0, Linha: 132, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 132, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: a, Código: C01, Índice na tabela: 47, Linha: 132, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: -, Código: B13, Índice na tabela: 0, Linha: 132, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: b, Código: C01, Índice na tabela: 48, Linha: 132, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 132, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: /, Código: B15, Índice na tabela: 0, Linha: 132, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.PFO, Lexeme: 2.0, Código: C07, Índice na tabela: 86, Linha: 132, Antes trunc.: 3, Depois trunc.: 3
-Tipo: Tipo.VOID, Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 133, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 133, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 133, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: +, Código: B12, Índice na tabela: 0, Linha: 133, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.PFO, Lexeme: 1.25e10, Código: C07, Índice na tabela: 87, Linha: 133, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 134, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 134, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 134, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: -, Código: B13, Índice na tabela: 0, Linha: 134, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.PFO, Lexeme: 9.5e-3, Código: C07, Índice na tabela: 88, Linha: 134, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 135, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 135, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 135, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: *, Código: B14, Índice na tabela: 0, Linha: 135, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.PFO, Lexeme: 7.0e+2, Código: C07, Índice na tabela: 89, Linha: 135, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 136, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 136, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 136, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: /, Código: B15, Índice na tabela: 0, Linha: 136, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.PFO, Lexeme: 2.5, Código: C07, Índice na tabela: 90, Linha: 136, Antes trunc.: 3, Depois trunc.: 3
-Tipo: Tipo.VOID, Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 137, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 137, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: return, Código: A21, Índice na tabela: 0, Linha: 138, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 138, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: }, Código: B11, Índice na tabela: 0, Linha: 139, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: endFunction, Código: C01, Índice na tabela: 51, Linha: 139, Antes trunc.: 11, Depois trunc.: 11
-Tipo: Tipo.VOID, Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 140, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: funcType, Código: C01, Índice na tabela: 44, Linha: 141, Antes trunc.: 8, Depois trunc.: 8
-Tipo: Tipo.VOID, Lexeme: void, Código: A25, Índice na tabela: 0, Linha: 141, Antes trunc.: 4, Depois trunc.: 4
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 141, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: testaIdentificadores, Código: C01, Índice na tabela: 91, Linha: 141, Antes trunc.: 20, Depois trunc.: 20
-Tipo: Tipo.VOID, Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 141, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: paramType, Código: C01, Índice na tabela: 46, Linha: 141, Antes trunc.: 9, Depois trunc.: 9
-Tipo: Tipo.VOID, Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 141, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 141, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: parametroComIdentificadorMuito, Código: C01, Índice na tabela: 92, Linha: 141, Antes trunc.: 49, Depois trunc.: 30
-Tipo: Tipo.VOID, Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 141, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: {, Código: B10, Índice na tabela: 0, Linha: 141, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 142, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 142, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 142, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: variavelComIdentificadorMuitoM, Código: C01, Índice na tabela: 93, Linha: 142, Antes trunc.: 48, Depois trunc.: 30
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 143, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 143, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 143, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: variavel_com_sublinhado_123456, Código: C01, Índice na tabela: 94, Linha: 143, Antes trunc.: 33, Depois trunc.: 30
-Tipo: Tipo.VOID, Lexeme: VARIAVELCOMCAIXA, Código: C01, Índice na tabela: 95, Linha: 144, Antes trunc.: 16, Depois trunc.: 16
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 144, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.INT, Lexeme: 1, Código: C06, Índice na tabela: 74, Linha: 144, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: variavelcomcaixa, Código: C01, Índice na tabela: 96, Linha: 145, Antes trunc.: 16, Depois trunc.: 16
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 145, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.INT, Lexeme: 2, Código: C06, Índice na tabela: 81, Linha: 145, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: variavel_com_sublinhado_123456, Código: C01, Índice na tabela: 94, Linha: 146, Antes trunc.: 33, Depois trunc.: 30
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 146, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: parametroComIdentificadorMuito, Código: C01, Índice na tabela: 92, Linha: 146, Antes trunc.: 49, Depois trunc.: 30
-Tipo: Tipo.VOID, Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 147, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: variavelComIdentificadorMuitoM, Código: C01, Índice na tabela: 93, Linha: 147, Antes trunc.: 48, Depois trunc.: 30
-Tipo: Tipo.VOID, Lexeme: return, Código: A21, Índice na tabela: 0, Linha: 148, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: }, Código: B11, Índice na tabela: 0, Linha: 149, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: endFunction, Código: C01, Índice na tabela: 51, Linha: 149, Antes trunc.: 11, Depois trunc.: 11
-Tipo: Tipo.VOID, Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 150, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: funcType, Código: C01, Índice na tabela: 44, Linha: 151, Antes trunc.: 8, Depois trunc.: 8
-Tipo: Tipo.VOID, Lexeme: void, Código: A25, Índice na tabela: 0, Linha: 151, Antes trunc.: 4, Depois trunc.: 4
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 151, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: testaCadeias, Código: C01, Índice na tabela: 97, Linha: 151, Antes trunc.: 12, Depois trunc.: 12
-Tipo: Tipo.VOID, Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 151, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 151, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: {, Código: B10, Índice na tabela: 0, Linha: 151, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 152, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: string, Código: A22, Índice na tabela: 0, Linha: 152, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 152, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: curta, Código: C01, Índice na tabela: 98, Linha: 152, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 152, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: longa, Código: C01, Índice na tabela: 99, Linha: 152, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 153, Antes trunc.: 7, Depois trunc.: 7
-Tipo: Tipo.VOID, Lexeme: character, Código: A03, Índice na tabela: 0, Linha: 153, Antes trunc.: 9, Depois trunc.: 9
-Tipo: Tipo.VOID, Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 153, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: c1, Código: C01, Índice na tabela: 100, Linha: 153, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 153, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: c2, Código: C01, Índice na tabela: 101, Linha: 153, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: curta, Código: C01, Índice na tabela: 98, Linha: 154, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 154, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.STRING, Lexeme: "ABC", Código: C04, Índice na tabela: 102, Linha: 154, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: longa, Código: C01, Índice na tabela: 99, Linha: 155, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 155, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.STRING, Lexeme: "ESTA CADEIA POSSUI MAIS DE T", Código: C04, Índice na tabela: 103, Linha: 155, Antes trunc.: 70, Depois trunc.: 30
-Tipo: Tipo.VOID, Lexeme: c1, Código: C01, Índice na tabela: 100, Linha: 156, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 156, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.CHC, Lexeme: 'A', Código: C05, Índice na tabela: 104, Linha: 156, Antes trunc.: 3, Depois trunc.: 3
-Tipo: Tipo.VOID, Lexeme: c2, Código: C01, Índice na tabela: 101, Linha: 157, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 157, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.CHC, Lexeme: 'z', Código: C05, Índice na tabela: 105, Linha: 157, Antes trunc.: 3, Depois trunc.: 3
-Tipo: Tipo.VOID, Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 158, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: curta, Código: C01, Índice na tabela: 98, Linha: 158, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 159, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: longa, Código: C01, Índice na tabela: 99, Linha: 159, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 160, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: c1, Código: C01, Índice na tabela: 100, Linha: 160, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 161, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.VOID, Lexeme: c2, Código: C01, Índice na tabela: 101, Linha: 161, Antes trunc.: 2, Depois trunc.: 2
-Tipo: Tipo.VOID, Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 162, Antes trunc.: 5, Depois trunc.: 5
-Tipo: Tipo.STRING, Lexeme: "1234567890123456789012345678", Código: C04, Índice na tabela: 106, Linha: 162, Antes trunc.: 52, Depois trunc.: 30
-Tipo: Tipo.VOID, Lexeme: return, Código: A21, Índice na tabela: 0, Linha: 163, Antes trunc.: 6, Depois trunc.: 6
-Tipo: Tipo.VOID, Lexeme: }, Código: B11, Índice na tabela: 0, Linha: 164, Antes trunc.: 1, Depois trunc.: 1
-Tipo: Tipo.VOID, Lexeme: endFunction, Código: C01, Índice na tabela: 51, Linha: 164, Antes trunc.: 11, Depois trunc.: 11
-Tipo: Tipo.VOID, Lexeme: endFunctions, Código: C01, Índice na tabela: 107, Linha: 166, Antes trunc.: 12, Depois trunc.: 12
-Tipo: Tipo.VOID, Lexeme: endProgram, Código: C01, Índice na tabela: 108, Linha: 167, Antes trunc.: 10, Depois trunc.: 10
+Lexeme: PrOgRaM, Código: A19, Índice na tabela: 0, Linha: 12
+Lexeme: ProjetoTeste2026, Código: C01, Índice na tabela: 1, Linha: 12
+Lexeme: DeClArAtIoNs, Código: A04, Índice na tabela: 0, Linha: 15
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 17
+Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 17
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 17
+Lexeme: contador, Código: C01, Índice na tabela: 3, Linha: 17
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 17
+Lexeme: indice, Código: C01, Índice na tabela: 4, Linha: 17
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 17
+Lexeme: total, Código: C01, Índice na tabela: 5, Linha: 17
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 17
+Lexeme: valor2, Código: C01, Índice na tabela: 6, Linha: 17
+Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 18
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 19
+Lexeme: real, Código: A20, Índice na tabela: 0, Linha: 19
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 19
+Lexeme: altura, Código: C01, Índice na tabela: 7, Linha: 19
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 19
+Lexeme: peso, Código: C01, Índice na tabela: 8, Linha: 19
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 19
+Lexeme: media, Código: C01, Índice na tabela: 9, Linha: 19
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 19
+Lexeme: taxa, Código: C01, Índice na tabela: 10, Linha: 19
+Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 20
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 21
+Lexeme: string, Código: A22, Índice na tabela: 0, Linha: 21
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 21
+Lexeme: nome, Código: C01, Índice na tabela: 11, Linha: 21
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 21
+Lexeme: mensagem, Código: C01, Índice na tabela: 12, Linha: 21
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 21
+Lexeme: descricao, Código: C01, Índice na tabela: 13, Linha: 21
+Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 22
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 23
+Lexeme: boolean, Código: A01, Índice na tabela: 0, Linha: 23
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 23
+Lexeme: ativo, Código: C01, Índice na tabela: 14, Linha: 23
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 23
+Lexeme: terminou, Código: C01, Índice na tabela: 15, Linha: 23
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 23
+Lexeme: valido, Código: C01, Índice na tabela: 16, Linha: 23
+Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 24
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 25
+Lexeme: character, Código: A03, Índice na tabela: 0, Linha: 25
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 25
+Lexeme: inicial, Código: C01, Índice na tabela: 17, Linha: 25
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 25
+Lexeme: codigo, Código: C01, Índice na tabela: 18, Linha: 25
+Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 26
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 27
+Lexeme: void, Código: A25, Índice na tabela: 0, Linha: 27
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 27
+Lexeme: semRetorno, Código: C01, Índice na tabela: 19, Linha: 27
+Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 28
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 29
+Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 29
+Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 29
+Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 29
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 29
+Lexeme: numeros, Código: C01, Índice na tabela: 20, Linha: 29
+Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 29
+Lexeme: 10, Código: C06, Índice na tabela: 21, Linha: 29
+Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 29
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 29
+Lexeme: amostras, Código: C01, Índice na tabela: 22, Linha: 29
+Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 29
+Lexeme: 25, Código: C06, Índice na tabela: 23, Linha: 29
+Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 29
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 29
+Lexeme: buffer, Código: C01, Índice na tabela: 24, Linha: 29
+Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 29
+Lexeme: 100, Código: C06, Índice na tabela: 25, Linha: 29
+Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 29
+Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 30
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 31
+Lexeme: real, Código: A20, Índice na tabela: 0, Linha: 31
+Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 31
+Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 31
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 31
+Lexeme: medidas, Código: C01, Índice na tabela: 26, Linha: 31
+Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 31
+Lexeme: 5, Código: C06, Índice na tabela: 27, Linha: 31
+Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 31
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 31
+Lexeme: resultados, Código: C01, Índice na tabela: 28, Linha: 31
+Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 31
+Lexeme: 12, Código: C06, Índice na tabela: 29, Linha: 31
+Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 31
+Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 32
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 33
+Lexeme: string, Código: A22, Índice na tabela: 0, Linha: 33
+Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 33
+Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 33
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 33
+Lexeme: textos, Código: C01, Índice na tabela: 30, Linha: 33
+Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 33
+Lexeme: 8, Código: C06, Índice na tabela: 31, Linha: 33
+Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 33
+Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 34
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 35
+Lexeme: boolean, Código: A01, Índice na tabela: 0, Linha: 35
+Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 35
+Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 35
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 35
+Lexeme: estados, Código: C01, Índice na tabela: 32, Linha: 35
+Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 35
+Lexeme: 4, Código: C06, Índice na tabela: 33, Linha: 35
+Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 35
+Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 36
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 37
+Lexeme: character, Código: A03, Índice na tabela: 0, Linha: 37
+Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 37
+Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 37
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 37
+Lexeme: letras, Código: C01, Índice na tabela: 34, Linha: 37
+Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 37
+Lexeme: 26, Código: C06, Índice na tabela: 35, Linha: 37
+Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 37
+Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 38
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 39
+Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 39
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 39
+Lexeme: IdentificadorComNomeExatamente, Código: C01, Índice na tabela: 36, Linha: 39
+Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 40
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 41
+Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 41
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 41
+Lexeme: identificador_com_sublinhado_1, Código: C01, Índice na tabela: 37, Linha: 41
+Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 42
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 43
+Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 43
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 43
+Lexeme: NomeComCaixaMista, Código: C01, Índice na tabela: 38, Linha: 43
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 43
+Lexeme: nomecomcaixamista, Código: C01, Índice na tabela: 39, Linha: 43
+Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 44
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 45
+Lexeme: real, Código: A20, Índice na tabela: 0, Linha: 45
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 45
+Lexeme: constanteGrande, Código: C01, Índice na tabela: 40, Linha: 45
+Lexeme: =, Código: C01, Índice na tabela: 41, Linha: 45
+Lexeme: 123456789012345678901234567890, Código: C06, Índice na tabela: 42, Linha: 45
+Lexeme: endDeclarations, Código: C01, Índice na tabela: 43, Linha: 47
+Lexeme: functions, Código: A13, Índice na tabela: 0, Linha: 50
+Lexeme: funcType, Código: C01, Índice na tabela: 44, Linha: 52
+Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 52
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 52
+Lexeme: soma, Código: C01, Índice na tabela: 45, Linha: 52
+Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 52
+Lexeme: paramType, Código: C01, Índice na tabela: 46, Linha: 52
+Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 52
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 52
+Lexeme: a, Código: C01, Índice na tabela: 47, Linha: 52
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 52
+Lexeme: b, Código: C01, Índice na tabela: 48, Linha: 52
+Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 52
+Lexeme: paramType, Código: C01, Índice na tabela: 46, Linha: 52
+Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 52
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 52
+Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 52
+Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 52
+Lexeme: {, Código: B10, Índice na tabela: 0, Linha: 52
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 53
+Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 53
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 53
+Lexeme: resultado, Código: C01, Índice na tabela: 50, Linha: 53
+Lexeme: resultado, Código: C01, Índice na tabela: 50, Linha: 54
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 54
+Lexeme: a, Código: C01, Índice na tabela: 47, Linha: 54
+Lexeme: +, Código: B12, Índice na tabela: 0, Linha: 54
+Lexeme: b, Código: C01, Índice na tabela: 48, Linha: 54
+Lexeme: +, Código: B12, Índice na tabela: 0, Linha: 54
+Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 54
+Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 55
+Lexeme: resultado, Código: C01, Índice na tabela: 50, Linha: 55
+Lexeme: return, Código: A21, Índice na tabela: 0, Linha: 56
+Lexeme: resultado, Código: C01, Índice na tabela: 50, Linha: 56
+Lexeme: }, Código: B11, Índice na tabela: 0, Linha: 57
+Lexeme: endFunction, Código: C01, Índice na tabela: 51, Linha: 57
+Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 58
+Lexeme: funcType, Código: C01, Índice na tabela: 44, Linha: 59
+Lexeme: real, Código: A20, Índice na tabela: 0, Linha: 59
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 59
+Lexeme: calculaMedia, Código: C01, Índice na tabela: 52, Linha: 59
+Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 59
+Lexeme: paramType, Código: C01, Índice na tabela: 46, Linha: 59
+Lexeme: real, Código: A20, Índice na tabela: 0, Linha: 59
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 59
+Lexeme: n1, Código: C01, Índice na tabela: 53, Linha: 59
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 59
+Lexeme: n2, Código: C01, Índice na tabela: 54, Linha: 59
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 59
+Lexeme: n3, Código: C01, Índice na tabela: 55, Linha: 59
+Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 59
+Lexeme: {, Código: B10, Índice na tabela: 0, Linha: 59
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 60
+Lexeme: real, Código: A20, Índice na tabela: 0, Linha: 60
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 60
+Lexeme: resultadoMedia, Código: C01, Índice na tabela: 56, Linha: 60
+Lexeme: resultadoMedia, Código: C01, Índice na tabela: 56, Linha: 61
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 61
+Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 61
+Lexeme: n1, Código: C01, Índice na tabela: 53, Linha: 61
+Lexeme: +, Código: B12, Índice na tabela: 0, Linha: 61
+Lexeme: n2, Código: C01, Índice na tabela: 54, Linha: 61
+Lexeme: +, Código: B12, Índice na tabela: 0, Linha: 61
+Lexeme: n3, Código: C01, Índice na tabela: 55, Linha: 61
+Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 61
+Lexeme: /, Código: B15, Índice na tabela: 0, Linha: 61
+Lexeme: 3.0, Código: C07, Índice na tabela: 57, Linha: 61
+Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 62
+Lexeme: resultadoMedia, Código: C01, Índice na tabela: 56, Linha: 62
+Lexeme: return, Código: A21, Índice na tabela: 0, Linha: 63
+Lexeme: resultadoMedia, Código: C01, Índice na tabela: 56, Linha: 63
+Lexeme: }, Código: B11, Índice na tabela: 0, Linha: 64
+Lexeme: endFunction, Código: C01, Índice na tabela: 51, Linha: 64
+Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 65
+Lexeme: funcType, Código: C01, Índice na tabela: 44, Linha: 66
+Lexeme: boolean, Código: A01, Índice na tabela: 0, Linha: 66
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 66
+Lexeme: verificaLimite, Código: C01, Índice na tabela: 58, Linha: 66
+Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 66
+Lexeme: paramType, Código: C01, Índice na tabela: 46, Linha: 66
+Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 66
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 66
+Lexeme: valor, Código: C01, Índice na tabela: 59, Linha: 66
+Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 66
+Lexeme: {, Código: B10, Índice na tabela: 0, Linha: 66
+Lexeme: if, Código: A15, Índice na tabela: 0, Linha: 67
+Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 67
+Lexeme: valor, Código: C01, Índice na tabela: 59, Linha: 67
+Lexeme: >=, Código: B23, Índice na tabela: 0, Linha: 67
+Lexeme: 0, Código: C06, Índice na tabela: 60, Linha: 67
+Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 67
+Lexeme: return, Código: A21, Índice na tabela: 0, Linha: 68
+Lexeme: true, Código: A23, Índice na tabela: 0, Linha: 68
+Lexeme: else, Código: A05, Índice na tabela: 0, Linha: 69
+Lexeme: return, Código: A21, Índice na tabela: 0, Linha: 70
+Lexeme: false, Código: A12, Índice na tabela: 0, Linha: 70
+Lexeme: endIf, Código: C01, Índice na tabela: 61, Linha: 71
+Lexeme: }, Código: B11, Índice na tabela: 0, Linha: 72
+Lexeme: endFunction, Código: C01, Índice na tabela: 51, Linha: 72
+Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 73
+Lexeme: funcType, Código: C01, Índice na tabela: 44, Linha: 74
+Lexeme: void, Código: A25, Índice na tabela: 0, Linha: 74
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 74
+Lexeme: demonstraComandos, Código: C01, Índice na tabela: 62, Linha: 74
+Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 74
+Lexeme: paramType, Código: C01, Índice na tabela: 46, Linha: 74
+Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 74
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 74
+Lexeme: limite, Código: C01, Índice na tabela: 63, Linha: 74
+Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 74
+Lexeme: paramType, Código: C01, Índice na tabela: 46, Linha: 74
+Lexeme: string, Código: A22, Índice na tabela: 0, Linha: 74
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 74
+Lexeme: rotulo, Código: C01, Índice na tabela: 64, Linha: 74
+Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 74
+Lexeme: {, Código: B10, Índice na tabela: 0, Linha: 74
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 75
+Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 75
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 75
+Lexeme: i, Código: C01, Índice na tabela: 65, Linha: 75
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 75
+Lexeme: acumulador, Código: C01, Índice na tabela: 66, Linha: 75
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 76
+Lexeme: real, Código: A20, Índice na tabela: 0, Linha: 76
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 76
+Lexeme: r, Código: C01, Índice na tabela: 67, Linha: 76
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 77
+Lexeme: string, Código: A22, Índice na tabela: 0, Linha: 77
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 77
+Lexeme: textoLocal, Código: C01, Índice na tabela: 68, Linha: 77
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 78
+Lexeme: character, Código: A03, Índice na tabela: 0, Linha: 78
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 78
+Lexeme: letraLocal, Código: C01, Índice na tabela: 69, Linha: 78
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 79
+Lexeme: boolean, Código: A01, Índice na tabela: 0, Linha: 79
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 79
+Lexeme: condicao, Código: C01, Índice na tabela: 70, Linha: 79
+Lexeme: i, Código: C01, Índice na tabela: 65, Linha: 81
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 81
+Lexeme: 0, Código: C06, Índice na tabela: 60, Linha: 81
+Lexeme: acumulador, Código: C01, Índice na tabela: 66, Linha: 82
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 82
+Lexeme: 0, Código: C06, Índice na tabela: 60, Linha: 82
+Lexeme: r, Código: C01, Índice na tabela: 67, Linha: 83
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 83
+Lexeme: 10.25, Código: C07, Índice na tabela: 71, Linha: 83
+Lexeme: textoLocal, Código: C01, Índice na tabela: 68, Linha: 84
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 84
+Lexeme: "TESTE DE CADEIA COM ESPACOS ", Código: C04, Índice na tabela: 72, Linha: 84
+Lexeme: letraLocal, Código: C01, Índice na tabela: 69, Linha: 85
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 85
+Lexeme: 'Z', Código: C05, Índice na tabela: 73, Linha: 85
+Lexeme: condicao, Código: C01, Índice na tabela: 70, Linha: 86
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 86
+Lexeme: true, Código: A23, Índice na tabela: 0, Linha: 86
+Lexeme: while, Código: A26, Índice na tabela: 0, Linha: 88
+Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 88
+Lexeme: i, Código: C01, Índice na tabela: 65, Linha: 88
+Lexeme: <, Código: B20, Índice na tabela: 0, Linha: 88
+Lexeme: limite, Código: C01, Índice na tabela: 63, Linha: 88
+Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 88
+Lexeme: {, Código: B10, Índice na tabela: 0, Linha: 89
+Lexeme: acumulador, Código: C01, Índice na tabela: 66, Linha: 90
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 90
+Lexeme: acumulador, Código: C01, Índice na tabela: 66, Linha: 90
+Lexeme: +, Código: B12, Índice na tabela: 0, Linha: 90
+Lexeme: i, Código: C01, Índice na tabela: 65, Linha: 90
+Lexeme: i, Código: C01, Índice na tabela: 65, Linha: 91
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 91
+Lexeme: i, Código: C01, Índice na tabela: 65, Linha: 91
+Lexeme: +, Código: B12, Índice na tabela: 0, Linha: 91
+Lexeme: 1, Código: C06, Índice na tabela: 74, Linha: 91
+Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 92
+Lexeme: acumulador, Código: C01, Índice na tabela: 66, Linha: 92
+Lexeme: }, Código: B11, Índice na tabela: 0, Linha: 93
+Lexeme: endWhile, Código: C01, Índice na tabela: 75, Linha: 93
+Lexeme: if, Código: A15, Índice na tabela: 0, Linha: 95
+Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 95
+Lexeme: condicao, Código: C01, Índice na tabela: 70, Linha: 95
+Lexeme: ==, Código: B17, Índice na tabela: 0, Linha: 95
+Lexeme: true, Código: A23, Índice na tabela: 0, Linha: 95
+Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 95
+Lexeme: {, Código: B10, Índice na tabela: 0, Linha: 96
+Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 97
+Lexeme: rotulo, Código: C01, Índice na tabela: 64, Linha: 97
+Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 98
+Lexeme: textoLocal, Código: C01, Índice na tabela: 68, Linha: 98
+Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 99
+Lexeme: letraLocal, Código: C01, Índice na tabela: 69, Linha: 99
+Lexeme: }, Código: B11, Índice na tabela: 0, Linha: 100
+Lexeme: else, Código: A05, Índice na tabela: 0, Linha: 101
+Lexeme: {, Código: B10, Índice na tabela: 0, Linha: 102
+Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 103
+Lexeme: "CONDICAO FALSA", Código: C04, Índice na tabela: 76, Linha: 103
+Lexeme: break, Código: A02, Índice na tabela: 0, Linha: 104
+Lexeme: }, Código: B11, Índice na tabela: 0, Linha: 105
+Lexeme: endIf, Código: C01, Índice na tabela: 61, Linha: 105
+Lexeme: if, Código: A15, Índice na tabela: 0, Linha: 107
+Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 107
+Lexeme: acumulador, Código: C01, Índice na tabela: 66, Linha: 107
+Lexeme: !=, Código: B18, Índice na tabela: 0, Linha: 107
+Lexeme: 0, Código: C06, Índice na tabela: 60, Linha: 107
+Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 107
+Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 108
+Lexeme: acumulador, Código: C01, Índice na tabela: 66, Linha: 108
+Lexeme: else, Código: A05, Índice na tabela: 0, Linha: 109
+Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 110
+Lexeme: 0, Código: C06, Índice na tabela: 60, Linha: 110
+Lexeme: endIf, Código: C01, Índice na tabela: 61, Linha: 111
+Lexeme: if, Código: A15, Índice na tabela: 0, Linha: 113
+Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 113
+Lexeme: r, Código: C01, Índice na tabela: 67, Linha: 113
+Lexeme: #, Código: B19, Índice na tabela: 0, Linha: 113
+Lexeme: 0.0, Código: C07, Índice na tabela: 77, Linha: 113
+Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 113
+Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 114
+Lexeme: r, Código: C01, Índice na tabela: 67, Linha: 114
+Lexeme: endIf, Código: C01, Índice na tabela: 61, Linha: 115
+Lexeme: return, Código: A21, Índice na tabela: 0, Linha: 117
+Lexeme: }, Código: B11, Índice na tabela: 0, Linha: 118
+Lexeme: endFunction, Código: C01, Índice na tabela: 51, Linha: 118
+Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 119
+Lexeme: funcType, Código: C01, Índice na tabela: 44, Linha: 120
+Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 120
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 120
+Lexeme: testaArrays, Código: C01, Índice na tabela: 78, Linha: 120
+Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 120
+Lexeme: paramType, Código: C01, Índice na tabela: 46, Linha: 120
+Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 120
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 120
+Lexeme: pos, Código: C01, Índice na tabela: 79, Linha: 120
+Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 120
+Lexeme: {, Código: B10, Índice na tabela: 0, Linha: 120
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 121
+Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 121
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 121
+Lexeme: local, Código: C01, Índice na tabela: 80, Linha: 121
+Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 121
+Lexeme: 1, Código: C06, Índice na tabela: 74, Linha: 121
+Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 121
+Lexeme: local, Código: C01, Índice na tabela: 80, Linha: 122
+Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 122
+Lexeme: 0, Código: C06, Índice na tabela: 60, Linha: 122
+Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 122
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 122
+Lexeme: numeros, Código: C01, Índice na tabela: 20, Linha: 122
+Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 122
+Lexeme: pos, Código: C01, Índice na tabela: 79, Linha: 122
+Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 122
+Lexeme: numeros, Código: C01, Índice na tabela: 20, Linha: 123
+Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 123
+Lexeme: 1, Código: C06, Índice na tabela: 74, Linha: 123
+Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 123
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 123
+Lexeme: local, Código: C01, Índice na tabela: 80, Linha: 123
+Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 123
+Lexeme: 0, Código: C06, Índice na tabela: 60, Linha: 123
+Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 123
+Lexeme: *, Código: B14, Índice na tabela: 0, Linha: 123
+Lexeme: 2, Código: C06, Índice na tabela: 81, Linha: 123
+Lexeme: amostras, Código: C01, Índice na tabela: 22, Linha: 124
+Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 124
+Lexeme: 2, Código: C06, Índice na tabela: 81, Linha: 124
+Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 124
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 124
+Lexeme: numeros, Código: C01, Índice na tabela: 20, Linha: 124
+Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 124
+Lexeme: 1, Código: C06, Índice na tabela: 74, Linha: 124
+Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 124
+Lexeme: %, Código: B16, Índice na tabela: 0, Linha: 124
+Lexeme: 3, Código: C06, Índice na tabela: 82, Linha: 124
+Lexeme: return, Código: A21, Índice na tabela: 0, Linha: 125
+Lexeme: amostras, Código: C01, Índice na tabela: 22, Linha: 125
+Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 125
+Lexeme: 2, Código: C06, Índice na tabela: 81, Linha: 125
+Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 125
+Lexeme: }, Código: B11, Índice na tabela: 0, Linha: 126
+Lexeme: endFunction, Código: C01, Índice na tabela: 51, Linha: 126
+Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 127
+Lexeme: funcType, Código: C01, Índice na tabela: 44, Linha: 128
+Lexeme: real, Código: A20, Índice na tabela: 0, Linha: 128
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 128
+Lexeme: testaExpressoes, Código: C01, Índice na tabela: 83, Linha: 128
+Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 128
+Lexeme: paramType, Código: C01, Índice na tabela: 46, Linha: 128
+Lexeme: real, Código: A20, Índice na tabela: 0, Linha: 128
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 128
+Lexeme: x, Código: C01, Índice na tabela: 84, Linha: 128
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 128
+Lexeme: y, Código: C01, Índice na tabela: 85, Linha: 128
+Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 128
+Lexeme: {, Código: B10, Índice na tabela: 0, Linha: 128
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 129
+Lexeme: real, Código: A20, Índice na tabela: 0, Linha: 129
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 129
+Lexeme: a, Código: C01, Índice na tabela: 47, Linha: 129
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 129
+Lexeme: b, Código: C01, Índice na tabela: 48, Linha: 129
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 129
+Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 129
+Lexeme: a, Código: C01, Índice na tabela: 47, Linha: 130
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 130
+Lexeme: -, Código: B13, Índice na tabela: 0, Linha: 130
+Lexeme: x, Código: C01, Índice na tabela: 84, Linha: 130
+Lexeme: b, Código: C01, Índice na tabela: 48, Linha: 131
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 131
+Lexeme: +, Código: B12, Índice na tabela: 0, Linha: 131
+Lexeme: y, Código: C01, Índice na tabela: 85, Linha: 131
+Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 132
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 132
+Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 132
+Lexeme: a, Código: C01, Índice na tabela: 47, Linha: 132
+Lexeme: +, Código: B12, Índice na tabela: 0, Linha: 132
+Lexeme: b, Código: C01, Índice na tabela: 48, Linha: 132
+Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 132
+Lexeme: *, Código: B14, Índice na tabela: 0, Linha: 132
+Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 132
+Lexeme: a, Código: C01, Índice na tabela: 47, Linha: 132
+Lexeme: -, Código: B13, Índice na tabela: 0, Linha: 132
+Lexeme: b, Código: C01, Índice na tabela: 48, Linha: 132
+Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 132
+Lexeme: /, Código: B15, Índice na tabela: 0, Linha: 132
+Lexeme: 2.0, Código: C07, Índice na tabela: 86, Linha: 132
+Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 133
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 133
+Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 133
+Lexeme: +, Código: B12, Índice na tabela: 0, Linha: 133
+Lexeme: 1.25e10, Código: C07, Índice na tabela: 87, Linha: 133
+Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 134
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 134
+Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 134
+Lexeme: -, Código: B13, Índice na tabela: 0, Linha: 134
+Lexeme: 9.5e-3, Código: C07, Índice na tabela: 88, Linha: 134
+Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 135
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 135
+Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 135
+Lexeme: *, Código: B14, Índice na tabela: 0, Linha: 135
+Lexeme: 7.0e+2, Código: C07, Índice na tabela: 89, Linha: 135
+Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 136
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 136
+Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 136
+Lexeme: /, Código: B15, Índice na tabela: 0, Linha: 136
+Lexeme: 2.5, Código: C07, Índice na tabela: 90, Linha: 136
+Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 137
+Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 137
+Lexeme: return, Código: A21, Índice na tabela: 0, Linha: 138
+Lexeme: c, Código: C01, Índice na tabela: 49, Linha: 138
+Lexeme: }, Código: B11, Índice na tabela: 0, Linha: 139
+Lexeme: endFunction, Código: C01, Índice na tabela: 51, Linha: 139
+Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 140
+Lexeme: funcType, Código: C01, Índice na tabela: 44, Linha: 141
+Lexeme: void, Código: A25, Índice na tabela: 0, Linha: 141
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 141
+Lexeme: testaIdentificadores, Código: C01, Índice na tabela: 91, Linha: 141
+Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 141
+Lexeme: paramType, Código: C01, Índice na tabela: 46, Linha: 141
+Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 141
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 141
+Lexeme: parametroComIdentificadorMuito, Código: C01, Índice na tabela: 92, Linha: 141
+Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 141
+Lexeme: {, Código: B10, Índice na tabela: 0, Linha: 141
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 142
+Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 142
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 142
+Lexeme: variavelComIdentificadorMuitoM, Código: C01, Índice na tabela: 93, Linha: 142
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 143
+Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 143
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 143
+Lexeme: variavel_com_sublinhado_123456, Código: C01, Índice na tabela: 94, Linha: 143
+Lexeme: VARIAVELCOMCAIXA, Código: C01, Índice na tabela: 95, Linha: 144
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 144
+Lexeme: 1, Código: C06, Índice na tabela: 74, Linha: 144
+Lexeme: variavelcomcaixa, Código: C01, Índice na tabela: 96, Linha: 145
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 145
+Lexeme: 2, Código: C06, Índice na tabela: 81, Linha: 145
+Lexeme: variavel_com_sublinhado_123456, Código: C01, Índice na tabela: 94, Linha: 146
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 146
+Lexeme: parametroComIdentificadorMuito, Código: C01, Índice na tabela: 92, Linha: 146
+Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 147
+Lexeme: variavelComIdentificadorMuitoM, Código: C01, Índice na tabela: 93, Linha: 147
+Lexeme: return, Código: A21, Índice na tabela: 0, Linha: 148
+Lexeme: }, Código: B11, Índice na tabela: 0, Linha: 149
+Lexeme: endFunction, Código: C01, Índice na tabela: 51, Linha: 149
+Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 150
+Lexeme: funcType, Código: C01, Índice na tabela: 44, Linha: 151
+Lexeme: void, Código: A25, Índice na tabela: 0, Linha: 151
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 151
+Lexeme: testaCadeias, Código: C01, Índice na tabela: 97, Linha: 151
+Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 151
+Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 151
+Lexeme: {, Código: B10, Índice na tabela: 0, Linha: 151
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 152
+Lexeme: string, Código: A22, Índice na tabela: 0, Linha: 152
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 152
+Lexeme: curta, Código: C01, Índice na tabela: 98, Linha: 152
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 152
+Lexeme: longa, Código: C01, Índice na tabela: 99, Linha: 152
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 153
+Lexeme: character, Código: A03, Índice na tabela: 0, Linha: 153
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 153
+Lexeme: c1, Código: C01, Índice na tabela: 100, Linha: 153
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 153
+Lexeme: c2, Código: C01, Índice na tabela: 101, Linha: 153
+Lexeme: curta, Código: C01, Índice na tabela: 98, Linha: 154
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 154
+Lexeme: "ABC", Código: C04, Índice na tabela: 102, Linha: 154
+Lexeme: longa, Código: C01, Índice na tabela: 99, Linha: 155
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 155
+Lexeme: "ESTA CADEIA POSSUI MAIS DE T", Código: C04, Índice na tabela: 103, Linha: 155
+Lexeme: c1, Código: C01, Índice na tabela: 100, Linha: 156
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 156
+Lexeme: 'A', Código: C05, Índice na tabela: 104, Linha: 156
+Lexeme: c2, Código: C01, Índice na tabela: 101, Linha: 157
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 157
+Lexeme: 'z', Código: C05, Índice na tabela: 105, Linha: 157
+Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 158
+Lexeme: curta, Código: C01, Índice na tabela: 98, Linha: 158
+Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 159
+Lexeme: longa, Código: C01, Índice na tabela: 99, Linha: 159
+Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 160
+Lexeme: c1, Código: C01, Índice na tabela: 100, Linha: 160
+Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 161
+Lexeme: c2, Código: C01, Índice na tabela: 101, Linha: 161
+Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 162
+Lexeme: "1234567890123456789012345678", Código: C04, Índice na tabela: 106, Linha: 162
+Lexeme: return, Código: A21, Índice na tabela: 0, Linha: 163
+Lexeme: }, Código: B11, Índice na tabela: 0, Linha: 164
+Lexeme: endFunction, Código: C01, Índice na tabela: 51, Linha: 164
+Lexeme: endFunctions, Código: C01, Índice na tabela: 107, Linha: 166
+Lexeme: endProgram, Código: C01, Índice na tabela: 108, Linha: 167
+Lexeme: NAO_E_VARIAVEL, Código: C01, Índice na tabela: 109, Linha: 173
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 173
+Lexeme: funcaoFantasma, Código: C01, Índice na tabela: 110, Linha: 173
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 173
+Lexeme: 12345, Código: C06, Índice na tabela: 111, Linha: 173
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 173
+Lexeme: "TEXTO", Código: C04, Índice na tabela: 112, Linha: 173
+Lexeme: boolean, Código: A01, Índice na tabela: 0, Linha: 177
+Lexeme: break, Código: A02, Índice na tabela: 0, Linha: 177
+Lexeme: character, Código: A03, Índice na tabela: 0, Linha: 177
+Lexeme: declarations, Código: A04, Índice na tabela: 0, Linha: 177
+Lexeme: else, Código: A05, Índice na tabela: 0, Linha: 177
+Lexeme: endDeclarations, Código: C01, Índice na tabela: 43, Linha: 177
+Lexeme: endFunction, Código: C01, Índice na tabela: 51, Linha: 178
+Lexeme: endIf, Código: C01, Índice na tabela: 61, Linha: 178
+Lexeme: endProgram, Código: C01, Índice na tabela: 108, Linha: 178
+Lexeme: endWhile, Código: C01, Índice na tabela: 75, Linha: 178
+Lexeme: false, Código: A12, Índice na tabela: 0, Linha: 178
+Lexeme: functions, Código: A13, Índice na tabela: 0, Linha: 178
+Lexeme: funcType, Código: C01, Índice na tabela: 44, Linha: 178
+Lexeme: if, Código: A15, Índice na tabela: 0, Linha: 179
+Lexeme: integer, Código: A16, Índice na tabela: 0, Linha: 179
+Lexeme: paramType, Código: C01, Índice na tabela: 46, Linha: 179
+Lexeme: print, Código: A18, Índice na tabela: 0, Linha: 179
+Lexeme: program, Código: A19, Índice na tabela: 0, Linha: 179
+Lexeme: real, Código: A20, Índice na tabela: 0, Linha: 179
+Lexeme: return, Código: A21, Índice na tabela: 0, Linha: 179
+Lexeme: string, Código: A22, Índice na tabela: 0, Linha: 179
+Lexeme: true, Código: A23, Índice na tabela: 0, Linha: 179
+Lexeme: varType, Código: C01, Índice na tabela: 2, Linha: 180
+Lexeme: void, Código: A25, Índice na tabela: 0, Linha: 180
+Lexeme: while, Código: A26, Índice na tabela: 0, Linha: 180
+Lexeme: ;, Código: B01, Índice na tabela: 0, Linha: 183
+Lexeme: ,, Código: B02, Índice na tabela: 0, Linha: 183
+Lexeme: :, Código: B03, Índice na tabela: 0, Linha: 183
+Lexeme: :=, Código: B04, Índice na tabela: 0, Linha: 183
+Lexeme: (, Código: B06, Índice na tabela: 0, Linha: 183
+Lexeme: ), Código: B07, Índice na tabela: 0, Linha: 183
+Lexeme: [, Código: B08, Índice na tabela: 0, Linha: 183
+Lexeme: ], Código: B09, Índice na tabela: 0, Linha: 183
+Lexeme: {, Código: B10, Índice na tabela: 0, Linha: 183
+Lexeme: }, Código: B11, Índice na tabela: 0, Linha: 183
+Lexeme: +, Código: B12, Índice na tabela: 0, Linha: 184
+Lexeme: -, Código: B13, Índice na tabela: 0, Linha: 184
+Lexeme: *, Código: B14, Índice na tabela: 0, Linha: 184
+Lexeme: /, Código: B15, Índice na tabela: 0, Linha: 184
+Lexeme: %, Código: B16, Índice na tabela: 0, Linha: 184
+Lexeme: ==, Código: B17, Índice na tabela: 0, Linha: 184
+Lexeme: !=, Código: B18, Índice na tabela: 0, Linha: 184
+Lexeme: #, Código: B19, Índice na tabela: 0, Linha: 184
+Lexeme: <, Código: B20, Índice na tabela: 0, Linha: 184
+Lexeme: <=, Código: B21, Índice na tabela: 0, Linha: 184
+Lexeme: >, Código: B22, Índice na tabela: 0, Linha: 184
+Lexeme: >=, Código: B23, Índice na tabela: 0, Linha: 184
+Lexeme: 0, Código: C06, Índice na tabela: 60, Linha: 187
+Lexeme: 1, Código: C06, Índice na tabela: 74, Linha: 187
+Lexeme: 9, Código: C06, Índice na tabela: 113, Linha: 187
+Lexeme: 10, Código: C06, Índice na tabela: 21, Linha: 187
+Lexeme: 999999999999999999999999999999, Código: C06, Índice na tabela: 114, Linha: 187
+Lexeme: 0.0, Código: C07, Índice na tabela: 77, Linha: 188
+Lexeme: 1.25, Código: C07, Índice na tabela: 115, Linha: 188
+Lexeme: 123456.789, Código: C07, Índice na tabela: 116, Linha: 188
+Lexeme: 1.0e10, Código: C07, Índice na tabela: 117, Linha: 188
+Lexeme: 2.5e-3, Código: C07, Índice na tabela: 118, Linha: 188
+Lexeme: 9.9e+8, Código: C07, Índice na tabela: 119, Linha: 188
+Lexeme: "CADEIA SIMPLES 123", Código: C04, Índice na tabela: 120, Linha: 189
+Lexeme: 'Q', Código: C05, Índice na tabela: 121, Linha: 189
+Lexeme: Alpha, Código: C01, Índice na tabela: 122, Linha: 190
+Lexeme: alpha, Código: C01, Índice na tabela: 123, Linha: 190
+Lexeme: ALPHA, Código: C01, Índice na tabela: 124, Linha: 190
+Lexeme: nome_1, Código: C01, Índice na tabela: 125, Linha: 191
+Lexeme: nome__2, Código: C01, Índice na tabela: 126, Linha: 191
+Lexeme: _inicio, Código: C01, Índice na tabela: 127, Linha: 191
+Lexeme: final_, Código: C01, Índice na tabela: 128, Linha: 191
+Lexeme: FILTRO, Código: C01, Índice na tabela: 129, Linha: 200
+Lexeme: DE, Código: C01, Índice na tabela: 130, Linha: 200
+Lexeme: CARACTERES, Código: C01, Índice na tabela: 131, Linha: 200

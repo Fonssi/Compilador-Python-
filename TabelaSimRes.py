@@ -8,7 +8,7 @@ class TabelSimRes:
             "variable":"C01", "functionName":"C02", "programName":"C03",
             "stringConst":"C04", "charConst":"C05", "intConst":"C06", "realConst":"C07"
         })
-        self.caracteresValidos = set("ABCDEFGHIJKLMNOPQRSTUVWXYZÁÉ0123456789.,;:()[]{}#!?/$ _\"'-*+=%<>")
+        self.caracteresValidos = set("ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.,;:()[]{}#!?/$ _\"'-*+=%<>$")
 
     def reservado(self, atomo):
         return atomo in self.palavrasReservadas or atomo.lower() in self.palavrasReservadas

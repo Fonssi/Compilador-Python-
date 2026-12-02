@@ -39,11 +39,12 @@ class AnaliseSintatica:
             w.write("RELATÓRIO DA TABELA DE SÍMBOLOS\nTexto fonte analisado: " + self.arquivo + "\n\n")
             for s in tabela.get_simbolos_atomo():
                 w.write(f"Entrada: {s.entrada}, Codigo: {s.codigo}, Lexeme: {s.lexeme},\n")
-                w.write(f"QtdCharAntesTrunc: {s.qtdChatAntesTrunc}, QtdCharDepoisTrunc: {s.qtdCharDepoisTrunc}, TipoSimb: {s.tipoSimb}, Linhas: {s.linhas}.\n")
+                w.write(f"QtdCharAntesTrunc: {s.qtdChatAntesTrunc}, QtdCharDepoisTrunc: {s.qtdCharDepoisTrunc},\n")
+                w.write(f"TipoSimb: {s.tipoSimb}, Linhas: {s.linhas}.\n")
                 w.write("-" * 60 + "\n")
 
     def relatorioLEX(self, nome_arq, tabela=None):
         with open(nome_arq + ".LEX", "w", encoding="utf-8") as w:
             w.write("RELATÓRIO LÉXICO\nTexto fonte analisado: " + self.arquivo + "\n\n")
             for a in self.lex.getAtomosLex():
-                w.write(f"Tipo: {a.tipo}, Lexeme: {a.tokens}, Código: {a.cod}, Índice na tabela: {a.indiceTabSimb}, Linha: {a.linha}, Antes trunc.: {a.qtdChatAntesTrunc}, Depois trunc.: {a.qtdChatDepoisTrunc}\n")
+                w.write(f"Lexeme: {a.tokens}, Código: {a.cod}, Índice na tabela: {a.indiceTabSimb}, Linha: {a.linha}\n")

@@ -168,40 +168,37 @@ endProgram
 
 /* -------------------- FIM DOS CASOS PRINCIPAIS -------------------- */
 
-/* Comentario de bloco com varias linhas.
-   Identificadores aqui dentro nao devem entrar na tabela:
+/* Comentario de bloco com varias linhas. 
+   Identificadores aqui dentro nao devem entrar na tabela: */
    NAO_E_VARIAVEL, funcaoFantasma, 12345, "TEXTO".
-*/
 
 /* -------------------- SEQUENCIA DE TOKENS LEXICOS -------------------- */
-/* A linha abaixo exercita palavras reservadas em caixa variada:
+/* A linha abaixo exercita palavras reservadas em caixa variada: */
    boolean break character declarations else endDeclarations
    endFunction endIf endProgram endWhile false functions funcType
    if integer paramType print program real return string true
    varType void while
-*/
 
-/* Simbolos de pontuacao e operadores:
+/* Simbolos de pontuacao e operadores: */
    ; , : := ( ) [ ] { }
    + - * / % == != # < <= > >=
-*/
 
-/* Constantes e identificadores adicionais para o lexer:
+/* Constantes e identificadores adicionais para o lexer: */
    0 1 9 10 999999999999999999999999999999999999
    0.0 1.25 123456.789 1.0e10 2.5e-3 9.9e+8
    "CADEIA SIMPLES 123" 'Q'
    Alpha alpha ALPHA
    nome_1 nome__2 _inicio final_
-*/
+
 
 /* Comentario de linha: os tokens seguintes nesta linha devem ser ignorados
    IGNORAR_ISTO 999 "NAO LER" := + - */
 
 /* Caracteres fora do alfabeto da linguagem, como @ e !, devem ser
    filtrados conforme a regra de primeiro nivel. O teste abaixo verifica
-   que o caractere invalido nao precisa funcionar como delimitador:
+   que o caractere invalido nao precisa funcionar como delimitador: */
    FILTRO@DE@CARACTERES
-*/
+
 
 /* Fim do arquivo de teste.
    O comentario esta corretamente fechado.
