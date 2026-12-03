@@ -1,7 +1,7 @@
 class TabelSimRes:
     def __init__(self):
         words = ["boolean break character declarations else endDeclarations endFunction endFunctions endIf endProgram endWhile false functions funcType if integer paramType print program real return string true varType void while".split()]
-        self.palavrasReservadas = {w: f"A{i:02d}" for i, w in enumerate(words[0], 1)}
+        self.palavrasReservadas = {w.lower(): f"A{i:02d}" for i, w in enumerate(words[0], 1)}
         symbols = [";", ",", ":", ":=", "?", "(", ")", "[", "]", "{", "}", "+", "-", "*", "/", "%", "==", "!=", "#", "<", "<=", ">", ">="]
         self.palavrasReservadas.update({s: f"B{i:02d}" for i, s in enumerate(symbols, 1)})
         self.palavrasReservadas.update({
